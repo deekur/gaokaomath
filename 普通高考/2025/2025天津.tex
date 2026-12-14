@@ -1,0 +1,189 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{unicode-math}
+\usepackage{xeCJKfntef}
+\linespread{1.5}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  BoldFeatures={SizeFeatures={
+    {Size={10.95-}, Font=lmroman12-bold.otf},
+  }},
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shserif}{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\setCJKfamilyfont{shsans}{Source Han Sans SC Medium}
+% 罗马数字与圈号走 CJK 字体（正文思源宋体，标题行内单独切回宋体）
+\xeCJKDeclareCharClass{CJK}{"2160,"2161,"2162,"2460,"2461,"2462,"2463,"2464}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSans{Source Han Sans SC Medium}
+\setmathfont{Latin Modern Math}
+\AtBeginDocument{\renewcommand{\parallel}{\mathrel{/\!/}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+% 大题题干/标题行：思源黑体 Medium（中文与西文、数字同走黑体）
+\newcommand{\sansline}[1]{{\CJKfamily{shsans}\SHSans #1}}
+\newcommand{\volhead}[1]{\par\vspace{4pt}{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsans}\SHSans #1\par}\vspace{3pt}}
+\newcommand{\sechead}[1]{\par\vspace{4pt}\noindent\sansline{#1}\par}
+\newcommand{\qn}[1]{\par\noindent（#1）}
+\newcommand{\optrow}[2]{\par\noindent\hspace{2em}\makebox[0.40\textwidth][l]{#1}#2}
+\newcommand{\optline}[1]{\par\noindent\hspace{2em}#1}
+\newcommand{\blank}{\underline{\hspace{3cm}}}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsemibold}{\SHSerifSB 2025}年普通高等学校招生全国统一考试（天津卷）\par}
+\vspace{2pt}
+{\centering\linespread{1}\fontsize{22}{26}\selectfont\CJKfamily{shsemibold}数\hspace{1em}学\par}
+\volhead{第{\CJKfamily{shserif}Ⅰ}卷}
+\par\noindent\hspace{2em}本卷共 9 小题，每小题 5 分，共 45 分.
+\sechead{参考公式：}
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 互斥，那么 $P(A\cup B)=P(A)+P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 相互独立，那么 $P(AB)=P(A)P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}柱体的体积公式 $V=Sh$，其中 $S$ 表示柱体的底面面积，$h$ 表示柱体的高.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}锥体的体积公式 $V=\dfrac{1}{3}Sh$，其中 $S$ 表示锥体的底面面积，$h$ 表示锥体的高.
+\sechead{一. 选择题：在每小题给出的四个选项中，只有一项是符合题目要求的.}
+\qn{1}已知全集 $U=\{1,2,3,4,5\}$，集合 $A=\{1,3\}$，$B=\{2,3,5\}$，则 $\complement_U(A\cup B)=$
+\optrow{（A）$\{1,2,4,5\}$}{（B）$\{1,3,4\}$}
+\optrow{（C）$\{1,2,3,5\}$}{（D）$\{4\}$}
+\qn{2}已知 $x\in\symbfup{R}$，则“$x=0$”是“$\sin2x=0$”的
+\optrow{（A）充分不必要条件}{（B）必要不充分条件}
+\optrow{（C）充要条件}{（D）既不充分也不必要条件}
+\qn{3}已知函数 $y=f(x)$ 的部分图象如下：
+\par{\centering
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.6pt]
+\draw[->] (-3.1,0) -- (3.1,0);
+\draw[->] (0,-2.6) -- (0,2.6);
+\draw[dashed,dash pattern=on 4pt off 3pt] (-1,-2.6) -- (-1,2.3);
+\draw[dashed,dash pattern=on 4pt off 3pt] (1,-2.6) -- (1,2.3);
+\draw (1,0) -- (1,0.09);
+\draw (-1,0) -- (-1,0.09);
+\draw (0,0.6) -- (0.09,0.6);
+\node[anchor=north west] at (1.04,-0.04) {1};
+\node[anchor=east] at (-0.10,0.16) {$O$};
+\node[anchor=west] at (3.13,-0.18) {$x$};
+\node[anchor=east] at (-0.08,2.45) {$y$};
+\begin{scope}
+\clip (-3.1,-2.6) rectangle (3.1,2.35);
+\draw[line width=1.1pt,smooth,samples=160,domain=-3.05:-1.06] plot (\x,{abs(\x)/(\x*\x-1)});
+\draw[line width=1.1pt,smooth,samples=160,domain=-0.94:0.94] plot (\x,{abs(\x)/(\x*\x-1)});
+\draw[line width=1.1pt,smooth,samples=160,domain=1.06:3.05] plot (\x,{abs(\x)/(\x*\x-1)});
+\end{scope}
+\end{tikzpicture}
+\par}
+则 $f(x)$ 的解析式可能为
+\optrow{（A）$f(x)=\dfrac{x}{1-|x|}$}{（B）$f(x)=\dfrac{x}{|x|-1}$}
+\optrow{（C）$f(x)=\dfrac{|x|}{1-x^2}$}{（D）$f(x)=\dfrac{|x|}{x^2-1}$}
+\clearpage
+\qn{4}已知 $m$ 是一条直线，$\alpha$，$\beta$ 是两个平面. 下列命题正确的是
+\optrow{（A）若 $m\parallel\alpha$，$m\parallel\beta$，则 $\alpha\parallel\beta$}{（B）若 $m\perp\alpha$，$m\perp\beta$，则 $\alpha\perp\beta$}
+\optrow{（C）若 $m\parallel\alpha$，$m\perp\beta$，则 $\alpha\perp\beta$}{（D）若 $\alpha\perp\beta$，$m\subset\alpha$，则 $m\perp\beta$}
+\qn{5}下列说法\CJKunderdot{错误}的是
+\optline{（A）若随机变量 $X\sim N(\mu,\sigma^2)$，则 $P(X\leqslant\mu-\sigma)=P(X\geqslant\mu+\sigma)$}
+\optline{（B）若随机变量 $X\sim N(1,2^2)$，$Y\sim N(2,2^2)$，则 $P(X\leqslant1)<P(Y\leqslant2)$}
+\optline{（C）样本相关系数的绝对值越接近 1，则成对数据的线性相关程度越强}
+\optline{（D）样本相关系数的绝对值越接近 0，则成对数据的线性相关程度越弱}
+\qn{6}已知数列 $\{a_n\}$ 的前 $n$ 项和为 $S_n=-n^2+8n$，则数列 $\{|a_n|\}$ 的前 12 项和为
+\optrow{（A）144}{（B）112}
+\optrow{（C）80}{（D）48}
+\qn{7}函数 $f(x)=0.3^x-\sqrt{x}$ 的零点所在的一个区间是
+\optrow{（A）$(0,0.3)$}{（B）$(0.3,0.5)$}
+\optrow{（C）$(0.5,1)$}{（D）$(1,2)$}
+\qn{8}已知函数 $f(x)=\sin(\omega x+\varphi)$（$\omega>0$，$-\pi<\varphi<\pi$）在区间 $\left[-\dfrac{5\pi}{12},\dfrac{\pi}{12}\right]$ 上单调递增，直线 $x=\dfrac{\pi}{12}$ 为曲线 $y=f(x)$ 的一条对称轴，点 $\left(\dfrac{\pi}{3},0\right)$ 为曲线 $y=f(x)$ 的一个对称中心，则 $f(x)$ 在区间 $\left[0,\dfrac{\pi}{2}\right]$ 上的最小值为
+\optrow{（A）$-\dfrac{\sqrt{3}}{2}$}{（B）$-\dfrac{1}{2}$}
+\optrow{（C）$-1$}{（D）$0$}
+\qn{9}已知双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的左、右焦点分别为 $F_1$ 和 $F_2$，以 $F_2$ 为焦点的抛物线 $y^2=2px$（$p>0$）与双曲线在第一象限的交点为 $P$. 若 $|PF_1|+|PF_2|=3|F_1F_2|$，则双曲线的离心率为
+\optrow{（A）2}{（B）5}
+\optrow{（C）$\dfrac{\sqrt{2}+1}{2}$}{（D）$\dfrac{\sqrt{5}+1}{2}$}
+\clearpage
+\volhead{第{\CJKfamily{shserif}Ⅱ}卷}
+\par\noindent\hspace{2em}本卷共 11 小题，共 105 分.
+\sechead{二. 填空题：本大题共 6 小题，每小题 5 分，共 30 分. 试题中包含两个空的，答对 1 个的给 3 分，全部答对的给 5 分.}
+\qn{10}$\mathrm{i}$ 是虚数单位，$\left|\dfrac{3-\mathrm{i}}{\mathrm{i}}\right|=$\blank.
+\qn{11}在 $(x-1)^6$ 的展开式中，$x^3$ 的系数为\blank.
+\qn{12}若直线 $x-y+6=0$ 与 $x$ 轴交于点 $A$，与 $y$ 轴交于点 $B$，与圆 $(x+1)^2+(y-3)^2=r^2$（$r>0$）交于 $C$，$D$ 两点，且 $|AB|=3|CD|$，则 $r=$\blank.
+\qn{13}小颖同学去某健康主题公园沿环形步道跑步锻炼，每周两次，每次跑五圈或六圈，每周第一次跑五圈和六圈的概率都是 0.5. 若第一次跑了五圈，则第二次跑五圈和六圈的概率分别为 0.4 和 0.6；若第一次跑了六圈，则第二次跑五圈和六圈的概率分别为 0.6 和 0.4. 小颖同学一周共跑十一圈的概率为\blank. 当小颖同学在一周内跑步不少于十一圈时，则认为这一周运动量合格. 假设各周之间跑步圈数互不影响，在 4 周的跑步锻炼中，以 $X$ 表示小颖同学运动量合格的周数，则 $X$ 的数学期望为\blank.
+\qn{14}在 $\triangle ABC$ 中，$\overrightarrow{AD}=\dfrac{1}{2}\overrightarrow{AB}$，$\overrightarrow{CE}=\dfrac{1}{3}\overrightarrow{CD}$. 记 $\overrightarrow{AB}=\symbfit{a}$，$\overrightarrow{AC}=\symbfit{b}$，用 $\symbfit{a}$ 和 $\symbfit{b}$ 表示 $\overrightarrow{AE}=$\blank；若 $|\overrightarrow{AE}|=5$，且 $AE\perp BC$，则 $\overrightarrow{AE}\cdot\overrightarrow{CD}=$\blank.
+\qn{15}已知 $a$，$b\in\symbfup{R}$，且 $(2a+b)x^2+bx-a-1\leqslant0$ 对任意 $x\in[-2,2]$ 成立，则 $2a+b$ 的最小值为\blank.
+\sechead{三. 解答题：本大题共 5 小题，共 75 分. 解答应写出文字说明，证明过程或演算步骤.}
+\qn{16}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 14} 分）}
+\par\noindent\hspace{2em}在 $\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$. 已知 $a\sin B=\sqrt{3}b\cos A$，$c-2b=1$，$a=\sqrt{7}$.
+\par\noindent\hspace{2em}（Ⅰ）求角 $A$ 的大小；
+\par\noindent\hspace{2em}（Ⅱ）求 $c$ 的值；
+\par\noindent\hspace{2em}（Ⅲ）求 $\sin(A+2B)$ 的值.
+\clearpage
+\qn{17}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 4，$E$，$F$ 分别为 $A_1D_1$ 和 $B_1C_1$ 的中点，$G$ 在线段 $CC_1$ 上，且 $CG=3GC_1$.
+\par\noindent\begin{minipage}[t]{0.58\textwidth}
+\hspace{2em}（Ⅰ）求证：$GF\perp$ 平面 $EBF$；\par\vspace{6pt}
+\hspace{2em}（Ⅱ）求平面 $EBF$ 和平面 $EBG$ 夹角的余弦值；\par\vspace{6pt}
+\hspace{2em}（Ⅲ）求三棱锥 $D-EBF$ 的体积.
+\end{minipage}\hfill\begin{minipage}[t]{0.40\textwidth}
+\vspace{-30pt}
+\begin{tikzpicture}[line width=0.6pt,scale=0.92]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3.4,0);
+\coordinate (C) at (4.3,0.9);
+\coordinate (D) at (0.9,0.9);
+\coordinate (A1) at (0,3.4);
+\coordinate (B1) at (3.4,3.4);
+\coordinate (C1) at (4.3,4.3);
+\coordinate (D1) at (0.9,4.3);
+\coordinate (E) at (0.45,3.85);
+\coordinate (F) at (3.85,3.85);
+\coordinate (G) at (4.3,3.45);
+\draw[dashed,dash pattern=on 4pt off 3pt] (A)--(D) (D)--(C) (D)--(D1) (E)--(G) (E)--(B);
+\draw (A)--(B)--(C)--(C1)--(D1)--(A1)--cycle;
+\draw (A1)--(B1)--(C1);
+\draw (B)--(B1);
+\draw (E)--(F)--(G);
+\draw (B)--(F) (B)--(G);
+\node[left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[left,xshift=-4pt] at (D) {$D$};
+\node[left] at (A1) {$A_1$};
+\node[below left] at (B1) {$B_1$};
+\node[above right] at (C1) {$C_1$};
+\node[above left] at (D1) {$D_1$};
+\node[anchor=south east,inner sep=0pt] at ([xshift=-2pt,yshift=3pt]E) {$E$};
+\node[anchor=south east,inner sep=0pt] at ([xshift=-2pt,yshift=2pt]F) {$F$};
+\node[right] at (G) {$G$};
+\end{tikzpicture}
+\end{minipage}
+\par\vspace{116pt}
+\qn{18}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\dfrac{1}{2}$，左焦点为 $F$，右顶点为 $A$，点 $P$ 在直线 $x=a$ 上，直线 $FP$ 的斜率为 $\dfrac{1}{3}$，$\triangle PFA$ 的面积为 $\dfrac{3}{2}$.
+\par\noindent\hspace{2em}（Ⅰ）求椭圆的方程；
+\par\noindent\hspace{2em}（Ⅱ）若过 $P$ 的直线与椭圆有唯一公共点 $B$（$B$ 异于 $A$）\kern-0.3em，求证：$FP$ 平分 $\angle AFB$.
+\par\vspace{210pt}
+\clearpage
+\qn{19}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知等差数列 $\{a_n\}$ 和等比数列 $\{b_n\}$ 满足 $a_1=b_1=2$，$a_2=b_2+1$，$a_3=b_3$.
+\par\noindent\hspace{2em}（Ⅰ）求 $\{a_n\}$ 和 $\{b_n\}$ 的通项公式；
+\par\noindent\hspace{2em}（Ⅱ）给定 $n\in\symbfup{N}^{*}$，记集合 $I=\{0,1\}$，集合
+\[T_n=\{p_1a_1b_1+p_2a_2b_2+\cdots+p_na_nb_n\mid p_1,p_2,\cdots,p_n\in I\}.\]
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{i}）求证：对任意的 $t\in T_n$，有 $t<a_{n+1}b_{n+1}$；
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{ii}）求 $T_n$ 中所有元素之和.
+\par\vspace{210pt}
+\clearpage
+\qn{20}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 16} 分）}
+\par\noindent\hspace{2em}已知 $a\in\symbfup{R}$，函数 $f(x)=ax-(\ln x)^2$.
+\par\noindent\hspace{2em}（Ⅰ）当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；
+\par\noindent\hspace{2em}（Ⅱ）若 $f(x)$ 有三个零点 $x_1$，$x_2$，$x_3$，且 $x_1<x_2<x_3$，
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{i}）求 $a$ 的取值范围；
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{ii}）求证：$(\ln x_2-\ln x_1)\ln x_3<\dfrac{4\mathrm{e}}{\mathrm{e}-1}$.
+\par\vspace{210pt}
+\end{document}

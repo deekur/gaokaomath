@@ -1,0 +1,211 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{unicode-math}
+\usepackage{xeCJKfntef}
+\linespread{1.5}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  BoldFeatures={SizeFeatures={
+    {Size={10.95-}, Font=lmroman12-bold.otf},
+  }},
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shserif}{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\setCJKfamilyfont{shsans}{Source Han Sans SC Medium}
+% 罗马数字与圈号走 CJK 字体（正文思源宋体，标题行内单独切回宋体）
+\xeCJKDeclareCharClass{CJK}{"2160,"2161,"2162,"2460,"2461,"2462,"2463,"2464}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSans{Source Han Sans SC Medium}
+\setmathfont{Latin Modern Math}
+\AtBeginDocument{\renewcommand{\parallel}{\mathrel{/\!/}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+% 大题题干/标题行：思源黑体 Medium（中文与西文、数字同走黑体）
+\newcommand{\sansline}[1]{{\CJKfamily{shsans}\SHSans #1}}
+\newcommand{\volhead}[1]{\par\vspace{4pt}{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsans}\SHSans #1\par}\vspace{3pt}}
+\newcommand{\sechead}[1]{\par\vspace{4pt}\noindent\sansline{#1}\par}
+\newcommand{\qn}[1]{\par\noindent（#1）}
+\newcommand{\optrow}[2]{\par\noindent\hspace{2em}\makebox[0.40\textwidth][l]{#1}#2}
+\newcommand{\optline}[1]{\par\noindent\hspace{2em}#1}
+\newcommand{\blank}{\underline{\hspace{3cm}}}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsemibold}{\SHSerifSB 2024}年普通高等学校招生全国统一考试（天津卷）\par}
+\vspace{2pt}
+{\centering\linespread{1}\fontsize{22}{26}\selectfont\CJKfamily{shsemibold}数\hspace{1em}学\par}
+\volhead{第{\CJKfamily{shserif}Ⅰ}卷}
+\par\noindent\hspace{2em}本卷共 9 小题，每小题 5 分，共 45 分.
+\sechead{参考公式：}
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 互斥，那么 $P(A\cup B)=P(A)+P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 相互独立，那么 $P(AB)=P(A)P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}条件概率公式 $P(B\mid A)=\dfrac{P(AB)}{P(A)}$，其中 $A$，$B$ 是两个随机事件，且 $P(A)>0$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}柱体的体积公式 $V=Sh$，其中 $S$ 表示柱体的底面面积，$h$ 表示柱体的高.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}锥体的体积公式 $V=\dfrac{1}{3}Sh$，其中 $S$ 表示锥体的底面面积，$h$ 表示锥体的高.
+\sechead{一. 选择题：在每小题给出的四个选项中，只有一项是符合题目要求的.}
+\qn{1}已知集合 $A=\{1,2,3,4\}$，$B=\{2,4,6,8\}$，则 $A\cap B=$
+\optrow{（A）$\{1,3\}$}{（B）$\{2,4\}$}
+\optrow{（C）$\{6,8\}$}{（D）$\{1,2,3,4,6,8\}$}
+\qn{2}已知 $a$，$b\in\symbfup{R}$，则“$a^3=b^3$”是“$3^a=3^b$”的
+\optrow{（A）充分不必要条件}{（B）必要不充分条件}
+\optrow{（C）充要条件}{（D）既不充分也不必要条件}
+\qn{3}将四组不同的成对样本数据进行“标准化”处理后，分别绘制成如下散点图，其中样本相关系数最大的为
+\newcommand{\scatterpanel}[2]{%
+\begin{tikzpicture}[x=0.62cm,y=0.62cm,line width=0.6pt]
+\draw[->] (-2.5,-2.5) -- (2.65,-2.5);
+\draw[->] (-2.5,-2.5) -- (-2.5,2.65);
+\foreach \t in {-2,-1,0,1,2}{
+  \draw (\t,-2.5) -- (\t,-2.34);
+  \node[below] at (\t,-2.58) {\fontsize{10.5}{12.6}\selectfont $\t$};
+  \draw (-2.5,\t) -- (-2.34,\t);
+  \node[left] at (-2.58,\t) {\fontsize{10.5}{12.6}\selectfont $\t$};
+}
+\node[anchor=west] at (2.68,-2.72) {$x$};
+\node[anchor=east] at (-2.62,2.62) {$y$};
+\foreach \p in {#2}{\fill \p circle (1pt);}
+\node[below] at (0,-3.25) {（#1）};
+\end{tikzpicture}}
+\par{\centering
+\scatterpanel{A}{(-1.89,-2.04),(-1.86,-1.61),(-1.82,-1.52),(-1.69,-1.43),(-1.14,-0.89),(-1.1,-1.37),(-1.1,-1.12),(-1.09,-0.99),(-0.92,-0.47),(-0.9,-0.77),(-0.78,-0.89),(-0.63,-0.99),(-0.6,-0.34),(-0.51,-0.78),(-0.51,-0.67),(-0.5,-0.38),(-0.5,-0.2),(-0.39,-0.23),(-0.38,0.04),(-0.3,-0.09),(-0.2,0.01),(-0.09,0.13),(-0.01,0.2),(0.0,0.0),(0.18,0.03),(0.21,0.41),(0.44,0.25),(0.5,0.53),(0.58,0.74),(0.76,0.72),(0.85,0.91),(0.86,1.03),(0.91,1.21),(0.94,0.77),(1.0,0.97),(1.13,0.76),(1.15,1.25),(1.17,1.08),(1.25,1.16),(1.31,1.4),(1.46,1.39),(1.65,1.78),(1.68,2.07),(1.8,1.94),(1.88,1.84)}%
+\hspace{1.2cm}%
+\scatterpanel{B}{(-1.57,2.11),(-1.5,1.52),(-1.39,1.09),(-1.36,0.76),(-1.3,0.14),(-1.27,0.69),(-1.19,0.02),(-1.05,-0.96),(-1.05,-0.29),(-1.03,0.59),(-0.91,0.84),(-0.85,0.51),(-0.6,-0.27),(-0.46,-0.15),(-0.44,-1.05),(-0.42,-1.2),(-0.41,-1.9),(-0.28,-1.99),(-0.28,-1.5),(-0.19,-2.0),(-0.03,-1.84),(-0.02,-1.59),(0.13,-0.87),(0.31,-1.54),(0.43,-1.51),(0.45,-0.98),(0.51,-0.87),(0.54,-1.28),(0.54,-0.18),(0.56,-0.45),(0.66,-0.79),(0.66,-0.3),(0.68,-1.42),(0.82,-0.53),(0.93,-0.79),(0.98,-0.64),(0.99,0.03),(1.09,-0.6),(1.13,-0.5),(1.14,-0.4),(1.19,0.48),(1.24,-0.45),(1.33,0.2),(1.35,1.18),(1.39,0.1),(1.46,0.83),(1.47,0.09),(1.54,0.35),(1.57,0.63),(1.58,1.75),(1.66,0.03),(1.69,1.85),(1.7,1.74)}
+\par}
+\par{\centering
+\scatterpanel{C}{(-1.7,0.49),(-1.59,1.2),(-1.58,1.35),(-1.51,0.67),(-1.41,1.79),(-1.36,1.01),(-1.34,1.59),(-1.32,0.71),(-1.26,1.62),(-1.18,0.69),(-1.02,0.23),(-1.01,0.39),(-1.0,0.9),(-0.92,1.45),(-0.91,0.62),(-0.91,1.65),(-0.85,0.9),(-0.73,0.2),(-0.71,0.66),(-0.63,0.48),(-0.55,0.89),(-0.51,0.43),(-0.46,0.2),(-0.45,-0.46),(-0.41,1.11),(-0.4,1.28),(-0.39,-0.08),(-0.35,0.03),(-0.23,-0.5),(-0.11,-0.76),(-0.08,-1.17),(0.06,-0.67),(0.12,-1.64),(0.12,-0.91),(0.2,0.06),(0.28,-0.87),(0.39,-0.77),(0.4,-1.63),(0.42,0.78),(0.55,-1.82),(0.62,-0.78),(0.64,-0.59),(0.82,-0.61),(0.86,-0.99),(0.88,-0.33),(0.94,-1.15),(0.97,-0.64),(1.07,-0.64),(1.23,-1.38),(1.39,-0.89),(1.46,-1.68),(1.46,-1.34),(1.52,-1.6),(1.8,-1.19),(1.82,-1.29),(2.0,-1.62),(2.06,-2.06)}%
+\hspace{1.2cm}%
+\scatterpanel{D}{(-1.76,-0.43),(-1.65,-0.5),(-1.63,0.81),(-1.57,0.86),(-1.54,1.33),(-1.47,-0.64),(-1.43,-1.39),(-1.4,0.36),(-1.38,0.51),(-1.33,-1.01),(-1.25,-0.06),(-1.22,0.5),(-1.07,-1.25),(-1.07,0.96),(-1.06,0.12),(-0.99,-1.07),(-0.99,0.46),(-0.97,1.84),(-0.92,-0.42),(-0.79,0.24),(-0.78,-0.05),(-0.74,-0.46),(-0.67,-1.01),(-0.63,-1.15),(-0.55,0.03),(-0.5,1.72),(-0.49,-1.56),(-0.47,-1.23),(-0.46,1.99),(-0.42,-0.11),(-0.3,-0.3),(-0.17,1.41),(-0.15,-0.89),(-0.01,-1.1),(0.05,-1.46),(0.07,1.04),(0.14,0.82),(0.22,-0.33),(0.34,-0.61),(0.34,-0.42),(0.34,0.68),(0.5,1.03),(0.56,0.85),(0.57,-1.54),(0.75,-2.15),(0.8,-0.7),(0.82,0.83),(0.88,0.46),(0.9,-0.18),(1.02,1.1),(1.17,1.11),(1.32,-1.04),(1.39,-1.48),(1.4,0.13),(1.45,-1.99),(1.72,-2.24),(1.75,-0.46),(1.93,-0.23),(1.98,0.04)}
+\par}
+\clearpage
+\qn{4}下列函数是偶函数的为
+\optrow{（A）$y=\dfrac{\mathrm{e}^x-x^2}{\mathrm{e}^x+x^2}$}{（B）$y=\dfrac{\cos x-x^2}{x^2+1}$}
+\optrow{（C）$y=\dfrac{\mathrm{e}^x-x}{\mathrm{e}^x+x}$}{（D）$y=\dfrac{\sin x-x}{x^2+1}$}
+\qn{5}设 $a=4.2^{-0.2}$，$b=4.2^{0.2}$，$c=\log_{4.2}0.2$，则 $a$，$b$，$c$ 的大小关系为
+\optrow{（A）$a<b<c$}{（B）$a<c<b$}
+\optrow{（C）$c<b<a$}{（D）$c<a<b$}
+\qn{6}已知 $m$，$n$ 是两条直线，$\alpha$ 是一个平面. 下列命题正确的是
+\optrow{（A）若 $m\parallel\alpha$，$m\perp n$，则 $n\perp\alpha$}{（B）若 $m\perp\alpha$，$m\perp n$，则 $n\perp\alpha$}
+\optrow{（C）若 $m\parallel\alpha$，$n\perp\alpha$，则 $m\perp n$}{（D）若 $m\perp\alpha$，$n\perp\alpha$，则 $m\perp n$}
+\qn{7}已知函数 $f(x)=3\sin\left(\omega x+\dfrac{\pi}{3}\right)$（$\omega>0$）的最小正周期为 $\pi$，则 $f(x)$ 在区间 $\left[-\dfrac{\pi}{12},\dfrac{\pi}{6}\right]$ 上的最小值为
+\optrow{（A）$-\dfrac{3\sqrt{3}}{2}$}{（B）$-\dfrac{3}{2}$}
+\optrow{（C）$0$}{（D）$\dfrac{3}{2}$}
+\qn{8}双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的左、右焦点分别为 $F_1$，$F_2$，点 $P$ 在双曲线右支上，直线 $PF_2$ 的斜率为 2. 若 $\triangle PF_1F_2$ 是直角三角形，且面积为 8，则双曲线的方程为
+\optrow{（A）$\dfrac{x^2}{2}-\dfrac{y^2}{8}=1$}{（B）$\dfrac{x^2}{4}-\dfrac{y^2}{8}=1$}
+\optrow{（C）$\dfrac{x^2}{8}-\dfrac{y^2}{2}=1$}{（D）$\dfrac{x^2}{8}-\dfrac{y^2}{4}=1$}
+\qn{9}在如图五面体中，棱 $AD$，$BE$，$CF$ 互相平行，且两两之间的距离均为 1. 若 $AD=1$，$BE=2$，$CF=3$，则该五面体的体积为
+\par\noindent\begin{minipage}[t]{0.52\textwidth}
+\vspace{6pt}
+\hspace{2em}（A）$\dfrac{\sqrt{3}}{6}$\hspace{2.2em}（B）$\dfrac{\sqrt{3}}{4}+\dfrac{1}{2}$\par\vspace{10pt}
+\hspace{2em}（C）$\dfrac{\sqrt{3}}{2}$\hspace{2.6em}（D）$\dfrac{3\sqrt{3}}{4}-\dfrac{1}{2}$
+\end{minipage}\hfill\begin{minipage}[t]{0.44\textwidth}
+\vspace{-36pt}
+\begin{tikzpicture}[line width=0.6pt,scale=1.08]
+\coordinate (A) at (0,0);
+\coordinate (B) at (0.91,-0.51);
+\coordinate (C) at (1.76,0);
+\coordinate (D) at (0.64,0.88);
+\coordinate (E) at (2.33,1.15);
+\coordinate (F) at (3.92,2.3);
+\draw[dashed,dash pattern=on 4pt off 3pt] (A)--(C);
+\draw (A)--(B)--(C);
+\draw (A)--(D)--(E)--(F)--(D);
+\draw (B)--(E);
+\draw (C)--(F);
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[anchor=north,inner sep=1pt] at ([xshift=1pt,yshift=-1pt]E) {$E$};
+\node[right] at (F) {$F$};
+\node[below] at (1.9,-1.15) {第（9）题图};
+\end{tikzpicture}
+\end{minipage}
+\clearpage
+\volhead{第{\CJKfamily{shserif}Ⅱ}卷}
+\par\noindent\hspace{2em}本卷共 11 小题，共 105 分.
+\sechead{二. 填空题：本大题共 6 小题，每小题 5 分，共 30 分. 试题中包含两个空的，答对 1 个的给 3 分，全部答对的给 5 分.}
+\qn{10}$\mathrm{i}$ 是虚数单位，复数 $(\sqrt{5}+\mathrm{i})(\sqrt{5}-2\mathrm{i})=$\blank.
+\qn{11}在 $\left(\dfrac{x^2}{3}+\dfrac{3}{x^2}\right)^6$ 的展开式中，常数项为\blank.
+\qn{12}已知圆 $(x-1)^2+y^2=25$ 的圆心与抛物线 $y^2=2px$ 的焦点 $F$ 重合，且两曲线在第一象限的交点为 $A$，则原点到直线 $AF$ 的距离为\blank.
+\qn{13}某校组织学生参加农业实践活动，期间安排了劳动技能比赛，比赛共 5 个项目，分别为整地做畦、旱田播种、作物移栽、田间灌溉、藤架搭建，规定每人参加其中 3 个项目. 假设每人参加每个项目的可能性相同，则甲同学参加“整地做畦”项目的概率为\blank；已知乙同学参加的 3 个项目中有“整地做畦”，则他还参加“田间灌溉”项目的概率为\blank.
+\qn{14}已知正方形 $ABCD$ 的边长为 1，$\overline{DE}=2\overline{EC}$. 若 $\overline{BE}=\lambda\overline{BA}+\mu\overline{BC}$，其中 $\lambda$，$\mu$ 为实数，则 $\lambda+\mu=$\blank；设 $F$ 是线段 $BE$ 上的动点，$G$ 为线段 $AF$ 的中点，则 $\overline{AF}\cdot\overline{DG}$ 的最小值为\blank.
+\qn{15}设 $a\in\symbfup{R}$，函数 $f(x)=2\sqrt{x^2-ax}-|ax-2|+1$. 若 $f(x)$ 恰有一个零点，则 $a$ 的取值范围是\blank.
+\sechead{三. 解答题：本大题共 5 小题，共 75 分. 解答应写出文字说明，证明过程或演算步骤.}
+\qn{16}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 14} 分）}
+\par\noindent\hspace{2em}在 $\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$. 已知 $\cos B=\dfrac{9}{16}$，$b=5$，$\dfrac{a}{c}=\dfrac{2}{3}$.
+\par\noindent\hspace{2em}（Ⅰ）求 $a$ 的值；
+\par\noindent\hspace{2em}（Ⅱ）求 $\sin A$ 的值；
+\par\noindent\hspace{2em}（Ⅲ）求 $\cos(B-2A)$ 的值.
+\clearpage
+\qn{17}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}如图，在四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AA_1\perp$ 平面 $ABCD$，$AB\perp AD$，$AB\parallel DC$，$AB=AA_1=2$，$AD=DC=1$，$M$，$N$ 分别为 $DD_1$，$B_1C_1$ 的中点.
+\par\noindent\begin{minipage}[t]{0.58\textwidth}
+\hspace{2em}（Ⅰ）求证：$D_1N\parallel$ 平面 $CB_1M$；\par\vspace{6pt}
+\hspace{2em}（Ⅱ）求平面 $CB_1M$ 与平面 $BB_1C_1C$ 夹角的余弦值；\par\vspace{6pt}
+\hspace{2em}（Ⅲ）求点 $B$ 到平面 $CB_1M$ 的距离.
+\end{minipage}\hfill\begin{minipage}[t]{0.40\textwidth}
+\vspace{-30pt}
+\begin{tikzpicture}[line width=0.6pt]
+\coordinate (A) at (1.0,1.02);
+\coordinate (B) at (0,0);
+\coordinate (C) at (1.66,0.55);
+\coordinate (D) at (2.52,1.07);
+\coordinate (A1) at (1.0,4.28);
+\coordinate (B1) at (0,3.42);
+\coordinate (C1) at (1.66,3.8);
+\coordinate (D1) at (2.52,4.35);
+\coordinate (M) at (2.52,2.71);
+\coordinate (N) at (0.83,3.61);
+\draw[dashed,dash pattern=on 4pt off 3pt] (A)--(B) (A)--(D) (A)--(A1) (B1)--(M);
+\draw (B)--(C)--(D)--(D1)--(A1)--(B1)--(C1)--(D1);
+\draw (B)--(B1);
+\draw (C)--(C1);
+\draw (D1)--(N);
+\draw (B1)--(C);
+\draw (C)--(M);
+\node[below] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[above left] at (A1) {$A_1$};
+\node[left] at (B1) {$B_1$};
+\node[anchor=west,inner sep=1pt] at ([yshift=-5pt]C1) {$C_1$};
+\node[right] at (D1) {$D_1$};
+\node[right] at (M) {$M$};
+\node[anchor=south,inner sep=1pt] at ([yshift=2pt]N) {$N$};
+\end{tikzpicture}
+\end{minipage}
+\par\vspace{116pt}
+\qn{18}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\dfrac{1}{2}$，左顶点为 $A$，下顶点为 $B$，点 $C$ 为线段 $OB$ 的中点（$O$ 为原点）\kern-0.3em，$\triangle ABC$ 的面积为 $\dfrac{3\sqrt{3}}{2}$.
+\par\noindent\hspace{2em}（Ⅰ）求椭圆的方程；
+\par\noindent\hspace{2em}（Ⅱ）过点 $C$ 的动直线与椭圆相交于 $P$，$Q$ 两点. 在 $y$ 轴上是否存在点 $T$，使得 $\overrightarrow{TP}\cdot\overrightarrow{TQ}\leqslant0$ 恒成立？若存在，求出点 $T$ 纵坐标的取值范围；若不存在，请说明理由.
+\par\vspace{210pt}
+\clearpage
+\qn{19}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知 $\{a_n\}$ 为公比大于 0 的等比数列，其前 $n$ 项和为 $S_n$，且 $a_1=1$，$S_2=a_3-1$.
+\par\noindent\hspace{2em}（Ⅰ）求 $\{a_n\}$ 的通项公式及 $S_n$；
+\par\noindent\hspace{2em}（Ⅱ）设数列 $\{b_n\}$ 满足 $b_n=\begin{cases}k, & n=a_k,\\ b_{n-1}+2k, & a_k<n<a_{k+1},\end{cases}$ 其中 $k\in\symbfup{N}^{*}$.
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{i}）求证：当 $n=a_{k+1}$（$k\in\symbfup{N}^{*}$，且 $k>1$）时，$b_{n-1}\geqslant a_kb_n$；
+\par\noindent\hspace{3.5em}（\makebox[0.8em][c]{ii}）求 $\sum\limits_{i=1}^{S_n}b_i$.
+\par\vspace{210pt}
+\clearpage
+\qn{20}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 16} 分）}
+\par\noindent\hspace{2em}已知函数 $f(x)=x\ln x$.
+\par\noindent\hspace{2em}（Ⅰ）求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；
+\par\noindent\hspace{2em}（Ⅱ）若 $f(x)\geqslant a(x-\sqrt{x})$ 对任意 $x\in(0,+\infty)$ 成立，求实数 $a$ 的值；
+\par\noindent\hspace{2em}（Ⅲ）若 $x_1$，$x_2\in(0,1)$，求证：$|f(x_1)-f(x_2)|\leqslant|x_1-x_2|^{\frac{1}{2}}$.
+\par\vspace{210pt}
+\end{document}
