@@ -1,0 +1,206 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{unicode-math}
+\usepackage{xeCJKfntef}
+\linespread{1.5}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  BoldFeatures={SizeFeatures={
+    {Size={10.95-}, Font=lmroman12-bold.otf},
+  }},
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shserif}{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\setCJKfamilyfont{shsans}{Source Han Sans SC Medium}
+% 罗马数字与圈号走 CJK 字体（正文思源宋体，标题行内单独切回宋体）
+\xeCJKDeclareCharClass{CJK}{"2160,"2161,"2162,"2460,"2461,"2462,"2463,"2464}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSans{Source Han Sans SC Medium}
+\setmathfont{Latin Modern Math}
+\AtBeginDocument{\renewcommand{\parallel}{\mathrel{/\!/}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+% 大题题干/标题行：思源黑体 Medium（中文与西文、数字同走黑体）
+\newcommand{\sansline}[1]{{\CJKfamily{shsans}\SHSans #1}}
+\newcommand{\volhead}[1]{\par\vspace{4pt}{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsans}\SHSans #1\par}\vspace{3pt}}
+\newcommand{\sechead}[1]{\par\vspace{4pt}\noindent\sansline{#1}\par}
+\newcommand{\qn}[1]{\par\noindent（#1）}
+\newcommand{\optrow}[2]{\par\noindent\hspace{2em}\makebox[0.40\textwidth][l]{#1}#2}
+\newcommand{\optline}[1]{\par\noindent\hspace{2em}#1}
+\newcommand{\blank}{\underline{\hspace{3cm}}}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\CJKfamily{shsemibold}{\SHSerifSB 2026}年普通高等学校招生全国统一考试（天津卷）\par}
+\vspace{2pt}
+{\centering\linespread{1}\fontsize{22}{26}\selectfont\CJKfamily{shsemibold}数\hspace{1em}学\par}
+\volhead{第{\CJKfamily{shserif}Ⅰ}卷}
+\par\noindent\hspace{2em}本卷共 9 小题，每小题 5 分，共 45 分.
+\sechead{参考公式：}
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 互斥，那么 $P(A\cup B)=P(A)+P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}如果事件 $A$，$B$ 相互独立，那么 $P(AB)=P(A)P(B)$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}条件概率公式 $P(B|A)=\dfrac{P(AB)}{P(A)}$，其中 $A$，$B$ 是两个随机事件，且 $P(A)>0$.
+\par\noindent\hspace{2em}{\rmfamily\bfseries\textbullet}\hspace{0.5em}锥体的体积公式 $V=\dfrac{1}{3}Sh$，其中 $S$ 表示锥体的底面面积，$h$ 表示锥体的高.
+\sechead{一. 选择题：在每小题给出的四个选项中，只有一项是符合题目要求的.}
+\qn{1}已知全集 $U=\{-2,{-1},0,1,2,3\}$，集合 $A=\{-1,0,1,3\}$，$B=\{-2,0,1\}$，则 $(\complement_U A)\cup B=$
+\optrow{（A）$\{-2\}$}{（B）$\{-2,2\}$}
+\optrow{（C）$\{0,1\}$}{（D）$\{-2,0,1,2\}$}
+\qn{2}已知 $x\in\symbfup{R}$，则“$x<0$”是“$x^2-3x>0$”的
+\optrow{（A）充分不必要条件}{（B）必要不充分条件}
+\optrow{（C）充要条件}{（D）既不充分也不必要条件}
+\qn{3}近年来，天津市不断强化野生动物保护工作，生态环境逐渐优化，吸引了越来越多的鸟类选择天津作为越冬栖息地. 用 $Y$ 表示某公园某种候鸟三月份的迁徙数量（单位：只），$x$ 表示该公园当月空气质量指数（AQI）\kern-0.3em. 根据近 9 年的观测数据，绘制散点图如下：
+\par{\centering
+\begin{tikzpicture}[x=0.036cm,y=0.0036cm,line width=0.6pt]
+\draw[->] (50,0) -- (142,0);
+\draw[->] (50,0) -- (50,730);
+\foreach \tx in {50,70,90,110,130}{
+  \draw (\tx,0) -- (\tx,14);
+  \node[below] at (\tx,-16) {\fontsize{10.5}{12.6}\selectfont \tx};
+}
+\foreach \tx in {60,80,100,120}{
+  \draw (\tx,0) -- (\tx,10);
+}
+\foreach \ty in {0,200,400,600}{
+  \draw (50,\ty) -- (51.4,\ty);
+  \node[left] at (47.4,\ty) {\fontsize{10.5}{12.6}\selectfont \ty};
+}
+\foreach \ty in {100,300,500}{
+  \draw (50,\ty) -- (51,\ty);
+}
+\node[anchor=west] at (53,718) {数量/只};
+\node[anchor=west] at (144,-52) {AQI};
+\foreach \p in {(69,621),(73,601),(77,510),(85,410),(91,541),(90.5,501),(109,209),(119,270),(124,260)}{
+  \fill \p circle (1pt);
+}
+\end{tikzpicture}
+\par}
+计算得样本相关系数为 $-0.91$，利用最小二乘法求得经验回归方程 $\hat{y}=-7.07x+1074.6$. 根据以上信息，如下判断正确的为
+\optline{（A）候鸟迁徙数量 $Y$ 与空气质量指数 $x$ 负相关}
+\optline{（B）空气质量指数 $x$ 越小，候鸟迁徙数量 $Y$ 一定越大}
+\optline{（C）若空气质量指数 $x=100$，则候鸟迁徙数量 $Y$ 一定小于 370}
+\optline{（D）候鸟迁徙数量 $Y$ 与空气质量指数 $x$ 不存在相关关系}
+\qn{4}已知函数 $y=f(x)$ 的部分图象如下：
+\par{\centering
+\begin{tikzpicture}[x=1.05cm,y=0.95cm,line width=0.6pt]
+\draw[->] (-1.87,0) -- (1.83,0);
+\draw[->] (0,-1.67) -- (0,1.67);
+\draw (1,0) -- (1,0.07);
+\draw (0,1) -- (0.07,1);
+\node[below] at (1,-0.04) {1};
+\node[left] at (-0.04,1) {1};
+\node[anchor=north west] at (0.05,-0.05) {$O$};
+\node[anchor=west] at (1.86,0) {$x$};
+\node[anchor=west] at (0.06,1.60) {$y$};
+\draw[line width=1.1pt,smooth,samples=120,domain=-1.10:1.10] plot (\x,{-\x+sin(pi*\x r)});
+\end{tikzpicture}
+\par}
+则 $f(x)$ 的解析式可能为
+\optrow{（A）$f(x)=x+\sin\pi x$}{（B）$f(x)=x-\sin\pi x$}
+\optrow{（C）$f(x)=-x+\sin\pi x$}{（D）$f(x)=x\sin\pi x$}
+\qn{5}在正方体 $ABCD-A_1B_1C_1D_1$ 中，下列判断\CJKunderdot{错误}的是
+\optrow{（A）直线 $A_1C_1\parallel$ 平面 $ABC$}{（B）直线 $AB\perp$ 直线 $CC_1$}
+\optrow{（C）平面 $A_1BC_1\parallel$ 平面 $ACD_1$}{（D）平面 $ACD_1\perp$ 平面 $ADD_1$}
+\qn{6}已知函数 $f(x)=|\ln x|$. 记 $a=f(2^{0.3})$，$b=f(3^{0.3})$，$c=f(3^{-0.5})$，则 $a$，$b$，$c$ 的大小关系为
+\optrow{（A）$a<b<c$}{（B）$c<a<b$}
+\optrow{（C）$c<b<a$}{（D）$a<c<b$}
+\qn{7}函数 $y=\left(x+\dfrac{1}{x}\right)\left(x+\dfrac{4}{x}\right)$ 的最小值为
+\optrow{（A）$8$}{（B）$9$}
+\optrow{（C）$10$}{（D）$13$}
+\qn{8}已知数列 $\{a_n\}$ 的前 $n$ 项和为 $S_n$，且 $S_{2n}-S_n=n$（$n\in\symbfup{N}^{*}$），$a_3=6$，则 $a_7+a_8=$
+\optrow{（A）$30$}{（B）$57$}
+\optrow{（C）$-3$}{（D）$-6$}
+\qn{9}已知双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的左焦点为 $F$，右顶点为 $A$. 点 $P$ 在双曲线上，且 $|FP|=|FA|$，$\angle FAP=30^\circ$，则双曲线的离心率为
+\optrow{（A）$4$}{（B）$\dfrac{8}{3}$}
+\optrow{（C）$\dfrac{8}{5}$}{（D）$\dfrac{4}{3}$}
+\needspace{10\baselineskip}
+\volhead{第{\CJKfamily{shserif}Ⅱ}卷}
+\par\noindent\hspace{2em}本卷共 11 小题，共 105 分.
+\sechead{二. 填空题：本大题共 6 小题，每小题 5 分，共 30 分. 试题中包含两个空的，答对 1 个的给 3 分，全部答对的给 5 分.}
+\qn{10}$\mathrm{i}$ 是虚数单位，复数 $(3+\mathrm{i})^2=$\blank.
+\qn{11}在 $(x+2y)^4$ 的展开式中，$x^3y$ 的系数为\blank.
+\qn{12}在 $\triangle ABC$ 中，$BC=4$，$AC=3$，$\cos A=-\dfrac{1}{4}$，则 $\sin B=$\blank.
+\qn{13}袋子中一共有 6 个大小质地完全相同的球，其中 1 个红球，2 个黄球，3 个白球. 现从中有放回地取三次，每次随机取一个球. 三次都没取到黄球的概率为\blank；若已知三次都没取到黄球，则至少有一次取到红球的概率为\blank.
+\qn{14}已知向量 $\symbfit{a}$，$\symbfit{b}$ 满足 $|\symbfit{a}|=\symbfit{a}\cdot\symbfit{b}=1$，$|\symbfit{b}|>1$，且 $\symbfit{c}=\lambda\symbfit{a}+\mu\symbfit{b}$（$\lambda$，$\mu\in\symbfup{R}$）\kern-0.3em. 若 $\symbfit{a}+\symbfit{b}-\symbfit{c}=\symbfup{0}$，则 $\lambda+\mu=$\blank；若 $|\symbfit{a}+\symbfit{b}-\symbfit{c}|=1$，则 $\lambda+\mu$ 的取值范围是\blank.
+\qn{15}\sansline{（本小题全部选对的给 5 分，选对但不全的给 2 分，选错或不答的给 0 分）}
+\par\noindent\hspace{2em}已知 $O$ 为坐标原点，$A$，$B$，$C$，$D$ 是抛物线 $y^2=2x$ 上互异的四点，直线 $AB$ 与直线 $CD$ 的交点 $P$ 在 $x$ 轴上，直线 $AC$，$BD$ 分别交 $x$ 轴于点 $M$ 和 $N$（$M$，$N$ 不重合）\kern-0.3em. 记点 $A$，$B$，$C$，$D$ 的纵坐标分别为 $y_A$，$y_B$，$y_C$，$y_D$. 给出下列结论：
+\par\noindent\hspace{2em}①\hspace{0.4em}若 $M$ 为抛物线的焦点，则 $y_A\cdot y_C=-2$；② $y_A\cdot y_B=y_C\cdot y_D$；
+\par\noindent\hspace{2em}③ $|OM|\cdot|ON|=2|OP|^2$；④ $|y_A-y_C|\cdot|OP|=|y_B-y_D|\cdot|OM|$；
+\par\noindent\hspace{2em}⑤\hspace{0.4em}若 $\triangle ACP$，$\triangle BDP$ 的面积分别为 $S_1$ 和 $S_2$，则 $S_1\cdot|ON|^2=S_2\cdot|OM|^2$.
+\par\noindent 其中，正确结论的序号为\blank.
+\sechead{三. 解答题：本大题共 5 小题，共 75 分. 解答应写出文字说明，证明过程或演算步骤.}
+\qn{16}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 14} 分）}
+\par\noindent\hspace{2em}已知函数 $f(x)=\sin\left(2x+\dfrac{\pi}{6}\right)$.
+\par\noindent\hspace{2em}（Ⅰ）求 $f(x)$ 的最小正周期；
+\par\noindent\hspace{2em}（Ⅱ）求 $f(x)$ 在区间 $\left[-\dfrac{\pi}{6},\dfrac{\pi}{12}\right]$ 上的最大值和最小值；
+\par\noindent\hspace{2em}（Ⅲ）已知 $\alpha\in\left(0,\dfrac{\pi}{2}\right)$ 且 $\sin\alpha=\dfrac{\sqrt{3}}{3}$，求 $f(\alpha)$ 的值.
+\needspace{13\baselineskip}
+\qn{17}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}如图，长方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AD=4$，$AA_1=3$，点 $E$，$F$ 分别在棱 $A_1D_1$ 和 $CC_1$ 上，且 $A_1E=3ED_1$，$CF=2FC_1$.
+\par\noindent\begin{minipage}[t]{0.60\textwidth}
+\hspace{2em}（Ⅰ）求证：$BD\perp$ 平面 $CEF$；\par\vspace{6pt}
+\hspace{2em}（Ⅱ）求平面 $AEF$ 与平面 $CEF$ 夹角的余弦值；\par\vspace{6pt}
+\hspace{2em}（Ⅲ）求三棱锥 $A-CEF$ 的体积.
+\end{minipage}\hfill\begin{minipage}[t]{0.38\textwidth}
+\vspace{-30pt}
+\begin{tikzpicture}[line width=0.6pt]
+\coordinate (A) at (0,0);
+\coordinate (B) at (1.19,-0.44);
+\coordinate (D) at (3.70,1.01);
+\coordinate (C) at (4.89,0.57);
+\coordinate (A1) at (0,2.52);
+\coordinate (B1) at (1.19,2.08);
+\coordinate (D1) at (3.70,3.53);
+\coordinate (C1) at (4.89,3.09);
+\coordinate (E) at (2.78,3.28);
+\coordinate (F) at (4.89,2.25);
+\draw[dashed,dash pattern=on 4pt off 3pt] (A)--(D) (D)--(C) (D)--(D1) (A)--(C) (A)--(E) (A)--(F) (E)--(C) (E)--(F) (B)--(D);
+\draw (A)--(B)--(C)--(C1)--(D1)--(A1)--cycle;
+\draw (A1)--(B1)--(C1);
+\draw (B)--(B1);
+\node[left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above right] at (D) {$D$};
+\node[left] at (A1) {$A_1$};
+\node[below left] at (B1) {$B_1$};
+\node[right] at (C1) {$C_1$};
+\node[above right] at (D1) {$D_1$};
+\node[above] at (E) {$E$};
+\node[right] at (F) {$F$};
+\end{tikzpicture}
+\end{minipage}
+\par\vspace{116pt}
+\qn{18}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\dfrac{1}{2}$，直线 $x=b$ 被椭圆截得的线段的长为 $\sqrt{3}$.
+\par\noindent\hspace{2em}（Ⅰ）求椭圆的方程；
+\par\noindent\hspace{2em}（Ⅱ）斜率为 $-\sqrt{3}$ 的直线与圆 $x^2+y^2=b^2$ 相切，与椭圆交于点 $P(x_1,y_1)$ 和 $Q(x_2,y_2)$（其中 $y_1<y_2$）\kern-0.3em. 记椭圆的上顶点为 $A$，直线 $AP$，$AQ$ 的斜率分别为 $k_1$ 和 $k_2$，求 $\dfrac{k_1}{k_2}$ 的值.
+\par\vspace{210pt}
+\clearpage
+\qn{19}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 15} 分）}
+\par\noindent\hspace{2em}已知等差数列 $\{a_n\}$ 和等比数列 $\{b_n\}$ 满足 $a_1=2$，$b_1=1$，$a_2=b_1+b_2$，$a_4=b_3-b_1$.
+\par\noindent\hspace{2em}（Ⅰ）求 $\{a_n\}$ 和 $\{b_n\}$ 的通项公式；
+\par\noindent\hspace{2em}（Ⅱ）对于 $n\in\symbfup{N}^{*}$，记集合 $E_n=\{x\in\symbfup{R}\mid x\leqslant n\text{，且存在}k\in\symbfup{N}^{*}\text{使得}x=a_k\text{或}x=b_k\}$，$c_n$ 为 $E_n$ 中元素的个数.
+\par\noindent\hspace{3.5em}{\settowidth{\dimen0}{（ii）}\makebox[\dimen0][l]{（i）}}求 $c_{3^n}$；
+\par\noindent\hspace{3.5em}（ii）求 $\sum\limits_{m=1}^{3^n-1}(-1)^m a_m c_m$.
+\par\vspace{210pt}
+\clearpage
+\qn{20}{\CJKfamily{shsemibold}（本小题满分 {\SHSerifSB 16} 分）}
+\par\noindent\hspace{2em}已知函数 $f(x)=e^x-\dfrac{2}{3}\sin x$.
+\par\noindent\hspace{2em}（Ⅰ）求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；
+\par\noindent\hspace{2em}（Ⅱ）证明当 $x\in\left[-\dfrac{1}{3},+\infty\right)$ 时，$f(x)\geqslant1+\dfrac{x}{3}$；
+\par\noindent\hspace{2em}（Ⅲ）求最大的实数 $\alpha$，使得 $f\left(\dfrac{1}{1}\right)f\left(\dfrac{1}{2}\right)f\left(\dfrac{1}{3}\right)\cdots f\left(\dfrac{1}{n}\right)>(n+1)^\alpha$ 对任意的 $n\in\symbfup{N}^{*}$ 成立.
+\par\vspace{210pt}
+\end{document}
