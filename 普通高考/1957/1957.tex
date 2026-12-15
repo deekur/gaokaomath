@@ -1,0 +1,180 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1957}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每小题7分，共35分）}
+\cqn{甲}化简$(2\frac{7}{9})^{\frac{1}{2}}+0.1^{-2}+(2\frac{10}{27})^{-\frac{2}{3}}$.
+\cqn{乙}求适合不等式$x^{2}+x<2$的实数$x$的范围.
+\cqn{丙}求证：$\cot 22^{\circ}30'=1+\sqrt{2}$.
+\cqn{丁}在四面体$ABCD$中，$AC=BD$，$P$、$Q$、$R$、$S$依次为棱$AB$、$BC$、$CD$、$DA$的中点. 求证：$PQRS$为一菱形.
+\cqne{戊}设$a$、$b$为异面二直线，$EF$为$a$、$b$的公垂线，$\alpha$为过$EF$中点且与$a$、$b$平行的平面，$M$为$a$上任一点，$N$为$b$上任一点. 求证：线段$MN$被平面$\alpha$二等分.（注）“异面二直线”也叫“不共面二直线”.
+\parthead{二、（15分）}
+解方程组
+\[
+\left\{\begin{aligned}
+&\lg(2x+1)+\lg(y-2)=1,\\
+&10^{xy}=10^{x}\cdot 10^{y}.
+\end{aligned}\right.
+\]
+（注）$\lg$是以$10$为底的对数$\log_{10}$的符号.
+\parthead{三、（15分）}
+若$\triangle ABC$的内切圆半径为$r$，求证$BC$边上的高$AD=\dfrac{2r\cos\dfrac{B}{2}\cos\dfrac{C}{2}}{\sin\dfrac{A}{2}}$.
+\parthead{四、（17分）}
+设$\triangle ABC$为锐角三角形，以$BC$边为直径作圆，并从$A$作此圆的切线$AD$，与圆切于$D$；又在$AB$边上取$AE$等于$AD$，并过$E$作$AB$的垂线与$AC$边的延长线交于$F$，求证：
+\subqn{（\makebox[0.8em][c]{i}）}$AE:AB=AC:AF$；
+\subqn{（\makebox[0.8em][c]{ii}）}$\triangle ABC$的面积$=\triangle AEF$的面积.
+\parthead{五、（18分）}
+求证：方程$x^{3}-(\sqrt{2}+1)x^{2}+(\sqrt{2}-q)x+q=0$的一个根是$1$，设这个方程的三个根是一个$\triangle ABC$的三个内角的正弦$\sin A$、$\sin B$、$\sin C$，求$A$、$B$、$C$的度数及$q$的数值.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\cqn{甲}$102\dfrac{11}{48}$.
+\cqn{乙}$-2<x<1$.
+\cqn{丙}证明：$\because\cot\dfrac{\alpha}{2}=\dfrac{1+\cos\alpha}{\sin\alpha}$（半角公式），$\therefore\cot 22^{\circ}30'=\dfrac{1+\cos 45^{\circ}}{\sin 45^{\circ}}=1+\sqrt{2}$.
+\cqn{丁}证明：连接$PQ$、$QR$、$RS$、$SP$. $\because P$、$Q$分别为$AB$、$BC$的中点（已知），$\therefore PQ\parallel AC$，$PQ=\dfrac{1}{2}AC$（三角形中位线定理）. $\because R$、$S$分别为$CD$、$DA$的中点（已知），$\therefore RS\parallel AC$，$RS=\dfrac{1}{2}AC$（三角形中位线定理），$\therefore PQ\parallel RS$，$PQ=RS$，$\therefore PQRS$为平行四边形. $\because P$、$S$分别为$AB$、$DA$的中点（已知），$\therefore PS=\dfrac{1}{2}BD$（三角形中位线定理）. $\because AC=BD$（已知），$\therefore PQ=PS$，$\therefore PQRS$为一菱形.
+\begin{center}
+\begin{tikzpicture}[scale=1.0, line width=0.6pt]
+\coordinate (A) at (2.2,3.4);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.6,0);
+\coordinate (D) at (2.0,1.15);
+\coordinate (P) at (1.1,1.7);
+\coordinate (Q) at (2.3,0);
+\coordinate (R) at (3.3,0.575);
+\coordinate (S) at (2.1,2.275);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw[dashed] (A) -- (D);
+\draw[dashed] (B) -- (D);
+\draw[dashed] (C) -- (D);
+\draw (P) -- (Q) -- (R) -- (S) -- cycle;
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[inner sep=1pt] at (2.18,0.80) {$D$};
+\node[left,inner sep=1pt] at (P) {$P$};
+\node[below] at (Q) {$Q$};
+\node[right,inner sep=1pt] at (3.42,0.62) {$R$};
+\node[left,inner sep=1pt] at (1.98,2.34) {$S$};
+\end{tikzpicture}
+\end{center}
+\cqne{戊}证明：过$a$、$b$分别作平面$\beta$、$\gamma$平行于$\alpha$，设$EF$的中点为$P$，$MN$与$\alpha$的交点为$Q$. $\because\beta\parallel\alpha\parallel\gamma$，$\therefore\dfrac{MQ}{QN}=\dfrac{EP}{PF}$（平行平面截线段成比例）. $\because EP=PF$（$P$为$EF$的中点），$\therefore MQ=QN$，$\therefore$线段$MN$被平面$\alpha$二等分.
+\begin{center}
+\begin{tikzpicture}[scale=1.25, line width=0.6pt]
+\coordinate (M) at (1.5,3.62);
+\coordinate (E) at (2.5,3.72);
+\coordinate (N) at (1.9,0.62);
+\coordinate (F) at (2.5,0.52);
+\coordinate (P) at (2.5,2.12);
+\coordinate (Q) at (1.7,2.12);
+\draw (0,3.22) -- (3.4,3.22) -- (4.0,4.02) -- (0.6,4.02) -- cycle;
+\draw (0,1.72) -- (3.4,1.72) -- (4.0,2.52) -- (0.6,2.52) -- cycle;
+\draw (0,0.22) -- (3.4,0.22) -- (4.0,1.02) -- (0.6,1.02) -- cycle;
+\draw (0.7,3.48) -- (3.3,3.74);
+\draw (1.3,0.66) -- (3.4,0.31);
+\draw (E) -- (F);
+\draw (M) -- (N);
+\node[inner sep=1pt] at (1.24,3.79) {$M$};
+\node[inner sep=1pt] at (2.22,3.79) {$E$};
+\node[inner sep=1pt] at (1.50,0.84) {$N$};
+\node[inner sep=1pt] at (1.86,0.37) {$F$};
+\node[right,inner sep=1pt] at (2.58,2.12) {$P$};
+\node[left,inner sep=1pt] at (1.62,2.12) {$Q$};
+\node[inner sep=1pt] at (3.62,3.92) {$a$};
+\node[inner sep=1pt] at (3.48,0.64) {$b$};
+\node[inner sep=1pt] at (0.44,3.44) {$\beta$};
+\node[inner sep=1pt] at (0.44,1.94) {$\alpha$};
+\node[inner sep=1pt] at (0.44,0.44) {$\gamma$};
+\end{tikzpicture}
+\end{center}
+\parthead{二、}
+$x=\dfrac{-7+\sqrt{145}}{4}$，$y=\dfrac{17+\sqrt{145}}{6}$.
+\needspace{8\baselineskip}\parthead{三、}
+证明：设$\triangle ABC$的面积为$S$，半周长为$p$，外接圆半径为$R$. $\because S=\dfrac{1}{2}BC\cdot AD$，$S=rp$，$\therefore AD=\dfrac{2rp}{BC}$. $\because BC=2R\sin A$，$CA=2R\sin B$，$AB=2R\sin C$（正弦定理），$\therefore AD=\dfrac{r(\sin A+\sin B+\sin C)}{\sin A}$. $\because\sin A+\sin B+\sin C=4\cos\dfrac{A}{2}\cos\dfrac{B}{2}\cos\dfrac{C}{2}$（和差化积），$\sin A=2\sin\dfrac{A}{2}\cos\dfrac{A}{2}$，$\therefore AD=\dfrac{2r\cos\dfrac{B}{2}\cos\dfrac{C}{2}}{\sin\dfrac{A}{2}}$.
+\begin{center}
+\begin{tikzpicture}[scale=1.0, line width=0.6pt]
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.6,0);
+\coordinate (A) at (3.1,3.0);
+\coordinate (D) at (3.1,0);
+\coordinate (O) at (2.783,1.123);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+\draw (O) circle[radius=1.123];
+\draw (O) -- (2.783,0);
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[left,inner sep=1pt] at (2.70,1.123) {$O$};
+\node[right,inner sep=1pt] at (2.86,0.52) {$r$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、}
+\subqn{（\makebox[0.8em][c]{i}）}证明：连接$GC$，其中$G$为$AB$与圆的另一交点. $\because AD$为切线（已知），$\therefore AD^{2}=AG\cdot AB$（切割线定理）. $\because AE=AD$（已知），$\therefore AE^{2}=AG\cdot AB$，$\therefore\dfrac{AE}{AB}=\dfrac{AG}{AE}$. $\because\angle BGC=90^{\circ}$（直径所对的圆周角为直角），$EF\perp AB$（已知），$\therefore GC\parallel EF$，$\therefore\dfrac{AG}{AE}=\dfrac{AC}{AF}$（平行线分线段成比例），$\therefore\dfrac{AE}{AB}=\dfrac{AC}{AF}$，$\therefore AE:AB=AC:AF$.
+\subqn{（\makebox[0.8em][c]{ii}）}证明：$\because\triangle ABC$与$\triangle AEF$有公共角$A$，$\therefore\dfrac{\triangle ABC\text{的面积}}{\triangle AEF\text{的面积}}=\dfrac{AB\cdot AC}{AE\cdot AF}$（有公共角的两个三角形面积之比等于夹此角两边乘积之比）. $\because AE\cdot AF=AB\cdot AC$（由（i）），$\therefore\triangle ABC$的面积$=\triangle AEF$的面积.
+\begin{center}
+\begin{tikzpicture}[scale=0.92, line width=0.6pt]
+\coordinate (B) at (0,0);
+\coordinate (C) at (4,0);
+\coordinate (O) at (2,0);
+\coordinate (A) at (3.4,2.6);
+\coordinate (D) at (1.347,1.890);
+\coordinate (G) at (2.524,1.930);
+\coordinate (E) at (1.675,1.281);
+\coordinate (F) at (4.581,-2.520);
+\draw (O) circle[radius=2];
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+\draw (G) -- (C);
+\draw (E) -- (F);
+\draw (A) -- (F);
+\node[above,inner sep=1pt] at (3.46,2.66) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above left,inner sep=1pt] at (1.28,1.96) {$D$};
+\node[inner sep=1pt] at (2.92,2.04) {$G$};
+\node[inner sep=1pt] at (1.16,0.72) {$E$};
+\node[right,inner sep=1pt] at (4.64,-2.58) {$F$};
+\node[below,inner sep=1pt] at (2,0) {$O$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+证明：$\because 1-(\sqrt{2}+1)+(\sqrt{2}-q)+q=0$，$\therefore 1$是方程的一个根，$\therefore$方程可分解为$(x-1)(x^{2}-\sqrt{2}x-q)=0$. $\because$三个根$\sin A$、$\sin B$、$\sin C$中必有一个是$1$，$\therefore$不妨设$\sin C=1$，$\therefore C=90^{\circ}$，$\sin A$、$\sin B$为方程$x^{2}-\sqrt{2}x-q=0$的两个根，$\therefore\sin A+\sin B=\sqrt{2}$，$\sin A\cdot\sin B=-q$（韦达定理）. $\because A+B=90^{\circ}$，$\therefore 2\sin 45^{\circ}\cos\dfrac{A-B}{2}=\sqrt{2}$（和差化积），$\therefore\cos\dfrac{A-B}{2}=1$，$\therefore A=B=45^{\circ}$，$\therefore q=-\sin 45^{\circ}\cdot\sin 45^{\circ}=-\dfrac{1}{2}$.
+\end{document}

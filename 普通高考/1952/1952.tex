@@ -1,0 +1,111 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=3.6em\hangafter=1\noindent\makebox[3.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1952}年招生数学试题\par}
+\vspace{6pt}
+\parthead{第一部分（占60\%）}
+\qn{一}分解因式：$x^{4}-y^{4}$.
+\qn{二}若$\lg 2x=2\lg x$，求$x=?$
+\qn{三}若方程$x^{3}+bx^{2}+cx+d=0$之三根为$1$，$-1$，$\dfrac{1}{2}$，则$c=?$
+\qn{四}若$\sqrt{x^{2}+7}-4=0$，求$x$.
+\qn{五}$\begin{vmatrix}1&2&3\\4&5&0\\3&2&1\end{vmatrix}=?$
+\qn{六}两圆半径都是四寸，一圆过另一圆的圆心，求公共弦长.
+\qn{七}$\triangle ABC$面积为$60$平方寸，$M$是$AB$的中点，$N$是$AC$的中点，求$S\triangle AMN=?$
+\qn{八}正十边形的一内角是多少度？
+\qn{九}祖冲之圆周率$\pi$为多少？
+\qn{十}球面积等于大圆面积的几倍？
+\qn{十一}直圆锥之底面半径为$3$尺，斜高为$5$尺，求体积.
+\qn{十二}正多面体有几种，名称如何？
+\qn{十三}$\sin\theta=\dfrac{1}{3}$，求$\cos 2\theta$.
+\qn{十四}方程$\operatorname{tg}2x=1$的通解是$x=?$
+\qn{十五}太阳的仰角为$30^\circ$时，塔影长$5$丈，求塔高.
+\qn{十六}$\triangle ABC$的边$b=3$寸，$c=4$寸，$A=30^\circ$，求$S\triangle ABC=?$
+\qn{十七}已知一直线过$(2,-3)$，斜率为$-1$，此直线方程如何？
+\qn{十八}若原点在圆上，此圆圆心为$(3,4)$，则此圆的方程是什么？
+\qn{十九}原点到$3x+4y+1=0$之距离是多少？
+\qn{二十}抛物线$y^{2}-8x+6y+17=0$之顶点坐标是什么？
+\parthead{第二部分（占40\%）}
+\qn{一}解方程：$x^{4}+5x^{3}-7x^{2}-8x-12=0$.
+\qn{二}$\triangle ABC$中$\angle A$的外角平分线与外接圆交于$D$，求证：$BD=CD$.
+\qn{三}设三角形的边长$a=4$，$b=5$，$c=6$，其角依次为$A$，$B$，$C$，求$\cos C$，$\sin C$，$\sin A$，并问$A$，$B$，$C$三角为锐角或钝角.
+\enlargethispage{10pt}
+\qn{四}一椭圆过$(2,3)$及$(-1,4)$二点，中心为原点，长短轴重合于坐标轴，试求其长短轴和焦点.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{第一部分}
+\qn{一}$(x-y)(x+y)(x^{2}+y^{2})$.
+\qn{二}$2$.
+\qn{三}$-1$.
+\qn{四}$\pm3$.
+\qn{五}$-24$.
+\qn{六}$4\sqrt{3}$（寸）.
+\qn{七}$15$（平方寸）.
+\qn{八}$144^\circ$.
+\qn{九}$3.1415926\cdots$.
+\qn{十}$4$倍.
+\qn{十一}$12\pi$（尺$^{3}$）.
+\qn{十二}$5$种：正四面体、正六面体、正八面体、正十二面体、正二十面体.
+\qn{十三}$\dfrac{7}{9}$.
+\qn{十四}$x=\dfrac{K\pi}{2}+\dfrac{\pi}{8}$（$K\in\symbfup{Z}$）.
+\qn{十五}$\dfrac{5}{3}\sqrt{3}$（丈）.
+\qn{十六}$3$（寸$^{2}$）.
+\qn{十七}$x+y+1=0$.
+\qn{十八}$(x-3)^{2}+(y-4)^{2}=5^{2}$.
+\qn{十九}$\dfrac{1}{5}$.
+\qn{二十}$(1,-3)$.
+\parthead{第二部分}
+\qn{一}$x_{1}=2$，$x_{2}=-6$，$x_{3}=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i$，$x_{4}=-\dfrac{1}{2}-\dfrac{\sqrt{3}}{2}i$.
+\qn{二}证明：延长$BA$至$E$，连接$DA$，$DB$，$DC$. $\because AD$平分$\angle A$的外角，$\therefore\angle EAD=\angle DAC$. $\because A$、$D$、$B$、$C$四点共圆，$\therefore\angle DAC+\angle DBC=180^\circ$（圆内接四边形对角互补）. $\because E$、$A$、$B$共线，$\therefore\angle EAD+\angle DAB=180^\circ$，$\therefore\angle DBC=\angle DAB$. $\because\angle DAB$与$\angle DCB$对同弧$DB$，$\therefore\angle DAB=\angle DCB$，$\therefore\angle DBC=\angle DCB$，$\therefore\triangle DBC$为等腰三角形，$BD=CD$.
+\begin{center}
+\begin{tikzpicture}[scale=1.0, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (D) at (0,2);
+\coordinate (B) at (-1.879,-0.684);
+\coordinate (C) at (1.879,-0.684);
+\coordinate (A) at (1.732,1);
+\coordinate (E) at (2.276,1.254);
+\draw (O) circle (2);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (D) -- (A);
+\draw (D) -- (B);
+\draw (D) -- (C);
+\draw (A) -- (E);
+\node[above] at (D) {$D$};
+\node[left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right, yshift=-4pt] at (A) {$A$};
+\node[above right] at (E) {$E$};
+\end{tikzpicture}
+\end{center}
+\qn{三}$\cos C=\dfrac{1}{8}$，$\sin C=\dfrac{3}{8}\sqrt{7}$，$\sin A=\dfrac{1}{4}\sqrt{7}$.$A$，$B$，$C$均为锐角.
+\qn{四}长轴：$\dfrac{2}{3}\sqrt{165}$，短轴：$\dfrac{2}{7}\sqrt{385}$，焦点：$F_{1}\left(0,\dfrac{2}{21}\sqrt{1155}\right)$，$F_{2}\left(0,-\dfrac{2}{21}\sqrt{1155}\right)$.
+\end{document}

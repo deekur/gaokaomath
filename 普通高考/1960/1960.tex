@@ -1,0 +1,162 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1960}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每小题6分，六小题共36分）}
+\subqn{（1）}解方程$\sqrt{2x^{2}-5}-\sqrt{5x-7}=0$.（限定在实数范围内）
+\subqn{（2）}有$5$组兰球队，每组$6$队.首先每组中各队进行单循环比赛（即每两队比赛一次），然后各组的冠军再进行单循环比赛.问先后共比赛多少次？
+\subqn{（3）}求证等比数列的各项的对数组成等差数列.（这里所说的等比数列的各项都是正数）.
+\subqn{（4）}求使等式$\sqrt{1-\sin^{2}\dfrac{x}{2}}=\cos\dfrac{x}{2}$成立的$x$值的范围.（$x$是$0^{\circ}$到$720^{\circ}$的角）.
+\subqn{（5）}如图，用钢珠测量机件上小孔的直径，所用钢珠的中心是$O$，直径是$12$毫米，将钢珠放在这小孔上，测得钢珠上端$D$到机件平面的距离$CD$是$9$毫米.求这小孔的直径$AB$的长.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0.75);
+\coordinate (D) at (0,2.25);
+\coordinate (C) at (0,0);
+\coordinate (A) at (-1.3,0);
+\coordinate (B) at (1.3,0);
+\draw (O) circle (1.5);
+\draw[dashed] (D) -- (0,-1.45);
+\draw[dashed] (A) -- (B);
+\draw[dashed] (O) -- (A);
+\draw (-1.3,0) -- (-1.85,0) -- (-1.85,-1.15) -- (1.85,-1.15) -- (1.85,0) -- (1.3,0);
+\draw (-1.85,0) -- (-1.3,0);
+\begin{scope}
+\clip (-1.85,0) rectangle (-1.3,-1.15);
+\foreach \x in {-2.9,-2.75,..., -1.2} {\draw (\x,0) -- (\x+1.15,-1.15);}
+\end{scope}
+\begin{scope}
+\clip (1.3,0) rectangle (1.85,-1.15);
+\foreach \x in {0.3,0.45,...,1.9} {\draw (\x,0) -- (\x+1.15,-1.15);}
+\end{scope}
+\node[above] at (D) {$D$};
+\node[right,inner sep=1pt] at (0.06,0.75) {$O$};
+\node[below left,inner sep=1pt] at (-0.04,-0.03) {$C$};
+\node[inner sep=1pt] at (-1.02,0.37) {$A$};
+\node[inner sep=1pt] at (1.16,0.17) {$B$};
+\end{tikzpicture}
+\end{center}
+\subqn{（6）}四棱锥$P$---$ABCD$的底面是一正方形，$PA$与底面垂直.已知$PA$是$3$厘米，$P$点到$BC$边的距离是$5$厘米.求$PC$的长.
+\parthead{二、（16分）}
+有一直圆柱，高是$20$厘米，底面半径是$5$厘米.它的一个内接长方体的体积是$800$立方厘米.求这长方体的底面的长和宽.
+\parthead{三、（16分）}
+从一船上看到在它的南$30^{\circ}$东的海面上有一灯塔.船以$30$浬/小时的速度向正东南方向航行半小时后，看到这个灯塔在船的正西方.问这时船与灯塔的距离是多少浬？（精确到$0.1$浬）.
+\parthead{四、（16分）}
+要在墙上开一矩形的大玻璃窗，周长限定为$6$米.
+\subqn{（1）}求以矩形的一条边长（$x$）表示窗户的面积（$y$）的函数式；
+\subqn{（2）}求这函数图象的顶点的坐标、对称轴的方程；
+\subqn{（3）}画出这函数的图象，并求出$x$的允许值的范围.
+\parthead{五、（16分）}
+下列（1）、（2）两题选作一题.
+\subqn{（1）}已知方程$2x^{2}-x\cdot4\sin\theta+3\cos\theta=0$的两个根相等，且$\theta$为锐角，求$\theta$和这个方程的两个根.
+\subqn{（2）}$a$是什么实数的时候，下列方程组的解是正数：
+\[
+\left\{\begin{aligned}
+&2x+ay=4\\
+&x+4y=8
+\end{aligned}\right.
+\]
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{一、}
+\subqn{（1）}$x=2$.
+\subqn{（2）}$85$次.
+\subqn{（3）}证明：设等比数列为$a$，$aq$，$aq^{2}$，$\cdots$，$aq^{n}$，$\cdots$（其中$a>0$，$q>0$，$n$是非负整数）. $\because\log aq^{n}=\log a+n\log q$，$\therefore$各项的对数依次为$\log a$，$\log a+\log q$，$\log a+2\log q$，$\cdots$，$\log a+n\log q$，$\cdots$. $\because$相邻两项的差都是$\log q$，$\therefore$等比数列的各项的对数组成等差数列.
+\subqn{（4）}$0^{\circ}\leqslant x\leqslant180^{\circ}$和$540^{\circ}\leqslant x\leqslant720^{\circ}$.
+\subqn{（5）}$6\sqrt{3}$毫米.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0.75);
+\coordinate (D) at (0,2.25);
+\coordinate (C) at (0,0);
+\coordinate (A) at (-1.3,0);
+\coordinate (B) at (1.3,0);
+\draw (O) circle (1.5);
+\draw[dashed] (D) -- (0,-1.45);
+\draw[dashed] (A) -- (B);
+\draw[dashed] (O) -- (A);
+\draw (-1.3,0) -- (-1.85,0) -- (-1.85,-1.15) -- (1.85,-1.15) -- (1.85,0) -- (1.3,0);
+\draw (-1.85,0) -- (-1.3,0);
+\begin{scope}
+\clip (-1.85,0) rectangle (-1.3,-1.15);
+\foreach \x in {-2.9,-2.75,..., -1.2} {\draw (\x,0) -- (\x+1.15,-1.15);}
+\end{scope}
+\begin{scope}
+\clip (1.3,0) rectangle (1.85,-1.15);
+\foreach \x in {0.3,0.45,...,1.9} {\draw (\x,0) -- (\x+1.15,-1.15);}
+\end{scope}
+\node[above] at (D) {$D$};
+\node[right,inner sep=1pt] at (0.06,0.75) {$O$};
+\node[below left,inner sep=1pt] at (-0.04,-0.03) {$C$};
+\node[inner sep=1pt] at (-1.02,0.37) {$A$};
+\node[inner sep=1pt] at (1.16,0.17) {$B$};
+\end{tikzpicture}
+\end{center}
+\subqn{（6）}$\sqrt{41}$厘米.
+\parthead{二、}
+长$4\sqrt{5}$厘米，宽$2\sqrt{5}$厘米.
+\parthead{三、}
+约$4.5$浬.
+\parthead{四、}
+\subqn{（1）}$y=x(3-x)$.
+\subqn{（2）}顶点$\left(\dfrac{3}{2},\dfrac{9}{4}\right)$，对称轴$x=\dfrac{3}{2}$.
+\subqn{（3）}$0<x<3$，图象如下图.
+\begin{center}
+\begin{tikzpicture}[scale=1.35, line width=0.6pt]
+\draw[->] (-0.35,0) -- (3.6,0) node[below] {$x$};
+\draw[->] (0,-0.35) -- (0,2.85) node[left] {$y$};
+\draw[dashed] (1.5,0) -- (1.5,2.25);
+\draw[domain=0:3,samples=80,smooth] plot (\x,{-\x*\x+3*\x});
+\foreach \x in {1,2,3} {\draw (\x,0) -- (\x,0.09); \node[below,inner sep=1pt] at (\x,-0.06) {$\x$};}
+\foreach \y in {1,2} {\draw (0,\y) -- (0.09,\y); \node[left,inner sep=1pt] at (-0.06,\y) {$\y$};}
+\draw (0.5,0) -- (0.5,0.06);
+\draw (2.5,0) -- (2.5,0.06);
+\draw (0,0.5) -- (0.06,0.5);
+\draw (0,1.5) -- (0.06,1.5);
+\draw (0,2.5) -- (0.06,2.5);
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node[above right,inner sep=1pt] at (1.56,2.28) {$\left(\dfrac{3}{2},\dfrac{9}{4}\right)$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+\subqn{（1）}$\theta=60^{\circ}$，两个根都是$\dfrac{\sqrt{3}}{2}$.
+\subqn{（2）}$a<2$.
+\end{document}

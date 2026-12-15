@@ -1,0 +1,178 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1959}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每小题6分，六小题共36分）}
+\subqn{（1）}已知$\lg 2=0.3010$，$\lg 7=0.8451$，求$\lg 35$.（注）$\lg$是以$10$为底的对数的符号.
+\subqn{（2）}化简$\dfrac{(1-i)^{3}}{1+i}$.
+\subqn{（3）}解不等式：$2x^{2}+5x<3$.
+\subqn{（4）}求$\cos 165^{\circ}$的值.
+\subqn{（5）}一直圆台上底的面积为$25\pi$平方厘米，下底的直径为$20$厘米，母线长为$10$厘米. 求这直圆台的侧面积.
+\subqn{（6）}有三条不在同一平面内的平行线$a$、$b$和$c$. 在线$a$上取一固定线段$AB$，在$c$、$b$上各任取一点$C$和$D$. 求证，不论$C$和$D$取在$c$、$b$的什么位置上，四面体$ABCD$的体积总是不变的.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (B) at (0,1.2);
+\coordinate (A) at (3.2,1.2);
+\coordinate (C) at (1.7,2.6);
+\coordinate (D) at (1.5,-0.2);
+\draw (-0.9,2.6) -- (4.3,2.6);
+\draw (-0.9,1.2) -- (4.3,1.2);
+\draw (-0.9,-0.2) -- (4.3,-0.2);
+\draw (B) -- (C) -- (A) -- (D) -- (B);
+\draw (C) -- (D);
+\draw[dashed] (B) -- (A);
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[above left,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (A) {$A$};
+\node[right] at (4.3,2.6) {$c$};
+\node[right] at (4.3,1.2) {$a$};
+\node[right] at (4.3,-0.2) {$b$};
+\end{tikzpicture}
+\end{center}
+\parthead{二、（16分）}
+三个数成等差数列，前两个数的和的三倍等于第三个数的二倍；如果第一个数减去$2$（仍当作第二项），三个数就成等比数列. 求原来的三个数.
+\parthead{三、（16分）}
+设有$\triangle ABC$，已知$\angle B=60^{\circ}$，$AC$边长为$4$，面积为$\sqrt{3}$. 求$AB$及$BC$两边的长.
+\parthead{四、（16分）}
+$A$、$B$、$C$是直线$\ell$上三点，$p$是这直线外一点. 已知$AB=BC=a$，$\angle APB=90^{\circ}$，$\angle BPC=45^{\circ}$，试求：
+\subqn{（1）}$\angle PBA$的正弦、余弦、正切；
+\subqn{（2）}线段$PB$的长；
+\subqn{（3）}$p$点到直线$\ell$的距离.
+\parthead{五、（16分）}
+延长圆$O$的两弦$AB$、$CD$交于圆外一点$E$，过$E$点作$DA$的平行线交$CB$的延长线于$F$，自$F$点作圆$O$的切线$FG$. 求证：$FG=FE$.
+\begin{center}
+\begin{tikzpicture}[scale=0.95, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0.55,1.50);
+\coordinate (B) at (1.50,0.55);
+\coordinate (C) at (-1.31,-0.92);
+\coordinate (D) at (0.92,-1.31);
+\coordinate (E) at (3.88,-1.83);
+\coordinate (F) at (3.44,1.55);
+\coordinate (G) at (0.02,1.60);
+\draw (O) circle (1.6);
+\draw (A) -- (E);
+\draw (C) -- (E);
+\draw (D) -- (A);
+\draw (C) -- (F);
+\draw (E) -- (F);
+\draw (F) -- (G);
+\node[above] at (A) {$A$};
+\node[above left] at (G) {$G$};
+\node[below,inner sep=1pt] at (1.98,0.02) {$B$};
+\node[left] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[right] at (E) {$E$};
+\node[right] at (F) {$F$};
+\node[left] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\subqn{（1）}$1.5441$.
+\subqn{（2）}$-2$.
+\subqn{（3）}$-3<x<\dfrac{1}{2}$.
+\subqn{（4）}$-\dfrac{\sqrt{6}+\sqrt{2}}{4}$.
+\subqn{（5）}$150\pi$平方厘米.
+\subqn{（6）}证明：$\because a\parallel b$，$\therefore$无论$D$在$b$上什么位置，$\triangle ABD$的面积不变. $\because c\parallel a$，$\therefore c$平行于$a$、$b$所决定的平面$ABD$，$\therefore$无论$C$在$c$上什么位置，$C$到底面$ABD$的高不变. $\because$四面体$ABCD$的体积等于底面$ABD$的面积与高乘积的三分之一，$\therefore$四面体$ABCD$的体积总是不变的.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (B) at (0,1.2);
+\coordinate (A) at (3.2,1.2);
+\coordinate (C) at (1.7,2.6);
+\coordinate (D) at (1.5,-0.2);
+\coordinate (O) at (1.7,1.2);
+\draw (-0.9,2.6) -- (4.3,2.6);
+\draw (-0.9,1.2) -- (4.3,1.2);
+\draw (-0.9,-0.2) -- (4.3,-0.2);
+\draw (B) -- (C) -- (A) -- (D) -- (B);
+\draw (C) -- (D);
+\draw[dashed] (B) -- (A);
+\draw[dashed] (C) -- (O);
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[above left,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (O) {$O$};
+\node[right] at (4.3,2.6) {$c$};
+\node[right] at (4.3,1.2) {$a$};
+\node[right] at (4.3,-0.2) {$b$};
+\end{tikzpicture}
+\end{center}
+\parthead{二、}
+$\dfrac{1}{4}$，$\dfrac{5}{4}$，$\dfrac{9}{4}$或$1$，$5$，$9$.
+\parthead{三、}
+$AB$的长为$\sqrt{7}\mp\sqrt{3}$，$BC$的长为$\sqrt{7}\pm\sqrt{3}$.
+\parthead{四、}
+\subqn{（1）}$\sin\angle PBA=\dfrac{2}{\sqrt{5}}$，$\cos\angle PBA=\dfrac{1}{\sqrt{5}}$，$\tan\angle PBA=2$.
+\subqn{（2）}$\dfrac{a}{\sqrt{5}}$.
+\subqn{（3）}$\dfrac{2}{5}a$.
+\parthead{五、}
+证明：$\because FE\parallel AD$（已知），$\therefore\angle FEB=\angle BAD$（两直线平行，同位角相等）. $\because\angle BAD=\angle FCE$（同弧所对的圆周角相等），$\therefore\angle FEB=\angle FCE$. $\because\angle BFE=\angle EFC$（公共角），$\therefore\triangle BFE\sim\triangle EFC$（两角对应相等），$\therefore\dfrac{FE}{FC}=\dfrac{FB}{FE}$，$\therefore FE^{2}=FB\cdot FC$. $\because FG$是圆$O$的切线、$FBC$是圆$O$的割线（已知），$\therefore FG^{2}=FB\cdot FC$（切割线定理）. $\because FE^{2}=FB\cdot FC$，$FG^{2}=FB\cdot FC$，$\therefore FE^{2}=FG^{2}$，$\therefore FG=FE$.
+\begin{center}
+\begin{tikzpicture}[scale=0.95, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0.55,1.50);
+\coordinate (B) at (1.50,0.55);
+\coordinate (C) at (-1.31,-0.92);
+\coordinate (D) at (0.92,-1.31);
+\coordinate (E) at (3.88,-1.83);
+\coordinate (F) at (3.44,1.55);
+\coordinate (G) at (0.02,1.60);
+\draw (O) circle (1.6);
+\draw (A) -- (E);
+\draw (C) -- (E);
+\draw (D) -- (A);
+\draw (C) -- (F);
+\draw (E) -- (F);
+\draw (F) -- (G);
+\node[above] at (A) {$A$};
+\node[above left] at (G) {$G$};
+\node[below,inner sep=1pt] at (1.98,0.02) {$B$};
+\node[left] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[right] at (E) {$E$};
+\node[right] at (F) {$F$};
+\node[left] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\end{document}

@@ -1,0 +1,222 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1962}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（6分）}
+某工厂第三年的产量比第一年的产量增长$21\%$，问平均每年比上年增产百分之几？又第一年的产量是第三年的产量的百分之几？（精确到$1\%$）.
+\parthead{二、（6分）}
+求$(1-2i)^{5}$的实部.
+\parthead{三、（6分）}
+解方程$\log(x-5)+\log(x+3)-2\log2=\log(2x-9)$.
+\parthead{四、（6分）}
+求$\sin(2\arcsin\dfrac{4}{5})$的值.
+\parthead{五、（8分）}
+求证：
+\subqn{（1）}圆内接平行四边形是矩形；
+\subqn{（2）}圆外切平行四边形是菱形.
+\parthead{六、（15分）}
+解方程组：
+\[
+\left\{\begin{aligned}
+&y^{2}-4x-2y+1=0\\
+&y=x+a
+\end{aligned}\right.
+\]
+并讨论：$a$取那些实数值时，这个方程组
+\subqn{（1）}有不同的两组实数解；
+\subqn{（2）}有相同的两组实数解；
+\subqn{（3）}没有实数解.
+\parthead{七、（15分）}
+如图，$ABCD$和$A'B'C'D'$都是正方形，而$A'$、$B'$、$C'$、$D'$顺次分$AB$、$BC$、$CD$、$DA$成$m:n$，并设$AB=1$.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (A) at (0,0); \coordinate (B) at (3,0);
+\coordinate (C) at (3,3); \coordinate (D) at (0,3);
+\coordinate (Ap) at (2,0); \coordinate (Bp) at (3,2);
+\coordinate (Cp) at (1,3); \coordinate (Dp) at (0,1);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (Ap) -- (Bp) -- (Cp) -- (Dp) -- cycle;
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (C) {$C$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[below,inner sep=1pt] at (Ap) {$A'$};
+\node[right,inner sep=1pt] at (Bp) {$B'$};
+\node[above,inner sep=1pt] at (Cp) {$C'$};
+\node[left,inner sep=1pt] at (Dp) {$D'$};
+\end{tikzpicture}
+\end{center}
+\subqn{（1）}求正方形$A'B'C'D'$的面积；
+\subqn{（2）}证明：正方形$A'B'C'D'$的面积不小于$\dfrac{1}{2}$.
+\parthead{八、（15分）}
+$D$是$\triangle ABC$内一点，已经知道$AB=AC=1$，$\angle CAB=63^{\circ}$，$\angle DAB=33^{\circ}$，$\angle DBA=27^{\circ}$，求$CD$.（$\sin27^{\circ}=0.4540$，最后结果计算到小数点后两位）.
+\parthead{九、（15分）}
+由正方体$ABCD$---$A_{1}B_{1}C_{1}D_{1}$的顶点$A$作这个正方体的对角线$A_{1}C$的垂线，垂线足为$E$，证明：$A_{1}E:EC=1:2$.（要求画图）
+\parthead{十、（8分）}
+求证：两两相交而不通过同一点的四条直线在同一平面内.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{一、}
+平均每年增长$10\%$，第一年的产量约是第三年的产量的$83\%$.
+\parthead{二、}
+$41$.
+\parthead{三、}
+$x=7$.
+\parthead{四、}
+$\dfrac{24}{25}$.
+\parthead{五、}
+\subqn{（1）}证明：设$ABCD$为圆内接平行四边形.$\because$平行四边形的对角相等，$\therefore$$\angle A=\angle C$.$\because$圆内接四边形的对角互补，$\therefore$$\angle A+\angle C=180^{\circ}$.$\therefore$$\angle A=\angle C=90^{\circ}$，$ABCD$是矩形.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\draw (0,0) circle (1.89);
+\draw (-1.6,-1) -- (1.6,-1) -- (1.6,1) -- (-1.6,1) -- cycle;
+\node[below left,inner sep=1pt] at (-1.6,-1) {$A$};
+\node[below right,inner sep=1pt] at (1.6,-1) {$B$};
+\node[above right,inner sep=1pt] at (1.6,1) {$C$};
+\node[above left,inner sep=1pt] at (-1.6,1) {$D$};
+\end{tikzpicture}
+\end{center}
+\subqn{（2）}证明：设平行四边形$ABCD$与圆相切于$E$、$F$、$G$、$H$四点，$E$在$AB$上，$F$在$BC$上，$G$在$CD$上，$H$在$DA$上.$\because$从圆外一点所作圆的两条切线长相等，$\therefore$$AE=AH$，$BE=BF$，$CF=CG$，$DG=DH$.四式相加得$AB+CD=AD+BC$.$\because$$ABCD$为平行四边形，$\therefore$$AB=CD$，$AD=BC$.$\therefore$$2AB=2AD$，即$AB=AD$，$ABCD$是菱形.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (A) at (-1.6,0); \coordinate (B) at (0,-2);
+\coordinate (C) at (1.6,0); \coordinate (D) at (0,2);
+\draw (0,0) circle (1.25);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\node[left,inner sep=1pt] at (A) {$A$};
+\node[below,inner sep=1pt] at (B) {$B$};
+\node[right,inner sep=1pt] at (C) {$C$};
+\node[above,inner sep=1pt] at (D) {$D$};
+\node[below left,inner sep=1pt] at (-0.98,-0.78) {$E$};
+\node[below right,inner sep=1pt] at (0.98,-0.78) {$F$};
+\node[above right,inner sep=1pt] at (0.98,0.78) {$G$};
+\node[above left,inner sep=1pt] at (-0.98,0.78) {$H$};
+\end{tikzpicture}
+\end{center}
+\parthead{六、}
+\[
+\left\{\begin{aligned}
+&x=3-a+2\sqrt{2-a}\\
+&y=3+2\sqrt{2-a}
+\end{aligned}\right.
+\qquad
+\left\{\begin{aligned}
+&x=3-a-2\sqrt{2-a}\\
+&y=3-2\sqrt{2-a}
+\end{aligned}\right.
+\]
+\subqn{（1）}$a<2$时有不同的两组实数解；
+\subqn{（2）}$a=2$时有相同的两组实数解；
+\subqn{（3）}$a>2$时没有实数解.
+\parthead{七、}
+\subqn{（1）}$\dfrac{m^{2}+n^{2}}{(m+n)^{2}}$.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (A) at (0,0); \coordinate (B) at (3,0);
+\coordinate (C) at (3,3); \coordinate (D) at (0,3);
+\coordinate (Ap) at (2,0); \coordinate (Bp) at (3,2);
+\coordinate (Cp) at (1,3); \coordinate (Dp) at (0,1);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (Ap) -- (Bp) -- (Cp) -- (Dp) -- cycle;
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (C) {$C$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[below,inner sep=1pt] at (Ap) {$A'$};
+\node[right,inner sep=1pt] at (Bp) {$B'$};
+\node[above,inner sep=1pt] at (Cp) {$C'$};
+\node[left,inner sep=1pt] at (Dp) {$D'$};
+\end{tikzpicture}
+\end{center}
+\subqn{（2）}证明：$\dfrac{m^{2}+n^{2}}{(m+n)^{2}}-\dfrac{1}{2}=\dfrac{(m-n)^{2}}{2(m+n)^{2}}\geqslant0$.$\therefore$正方形$A'B'C'D'$的面积不小于$\dfrac{1}{2}$.
+\parthead{八、}
+$CD\approx0.61$.
+\begin{center}
+\begin{tikzpicture}[scale=1.3, line width=0.6pt]
+\coordinate (A) at (0,2.6); \coordinate (B) at (-1.6,0);
+\coordinate (C) at (1.6,0); \coordinate (D) at (-0.12,1.12);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D); \draw (B) -- (D); \draw (C) -- (D);
+\draw (A) ++(238.4:0.45) arc (238.4:265.4:0.45);
+\draw (A) ++(265.4:0.65) arc (265.4:301.6:0.65);
+\draw (B) ++(37.1:0.55) arc (37.1:58.4:0.55);
+\node[above,inner sep=1pt] at (A) {$A$};
+\node[below left,inner sep=1pt] at (B) {$B$};
+\node[below right,inner sep=1pt] at (C) {$C$};
+\node[below,inner sep=1pt] at (-0.12,1.02) {$D$};
+\node[inner sep=1pt] at (-0.22,1.88) {\scriptsize $33^{\circ}$};
+\node[inner sep=1pt] at (0.26,1.8) {\scriptsize $30^{\circ}$};
+\node[inner sep=1pt] at (-0.82,0.24) {\scriptsize $27^{\circ}$};
+\end{tikzpicture}
+\end{center}
+\parthead{九、}
+证明：连接$AC$.设正方体的棱长为$a$，则$AC=\sqrt{2}a$.在直角三角形$A_{1}AC$中，$\because$$AE\perp A_{1}C$，$\therefore$$A_{1}A^{2}=A_{1}E\cdot A_{1}C$（射影定理），即$A_{1}E\cdot A_{1}C=a^{2}$.$\because$$AC^{2}=EC\cdot A_{1}C$（射影定理），$\therefore$$EC\cdot A_{1}C=2a^{2}$.两式相除得$\dfrac{A_{1}E}{EC}=\dfrac{1}{2}$，即$A_{1}E:EC=1:2$.
+\begin{center}
+\begin{tikzpicture}[scale=1.25, line width=0.6pt]
+\coordinate (A) at (0,0); \coordinate (B) at (2.6,0);
+\coordinate (C) at (3.6,1); \coordinate (D) at (1,1);
+\coordinate (A1) at (0,2.6); \coordinate (B1) at (2.6,2.6);
+\coordinate (C1) at (3.6,3.6); \coordinate (D1) at (1,3.6);
+\coordinate (E) at (1.2,2.07);
+\draw (A) -- (B) -- (C) -- (C1) -- (D1) -- (A1) -- cycle;
+\draw (B) -- (B1) -- (C1);
+\draw (A1) -- (B1);
+\draw[dashed] (D) -- (D1);
+\draw[dashed] (D) -- (A);
+\draw[dashed] (D) -- (C);
+\draw[dashed] (A) -- (C);
+\draw[dashed] (A1) -- (C);
+\draw[dashed] (A) -- (E);
+\draw (E) ++(0.16,-0.07) -- ++(-0.07,-0.16) -- ++(-0.16,0.07);
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below,inner sep=1pt] at (B) {$B$};
+\node[right,inner sep=1pt] at (C) {$C$};
+\node[below,inner sep=1pt] at (1,0.92) {$D$};
+\node[left,inner sep=1pt] at (A1) {$A_{1}$};
+\node[below right,inner sep=1pt] at (B1) {$B_{1}$};
+\node[above right,inner sep=1pt] at (C1) {$C_{1}$};
+\node[above,inner sep=1pt] at (D1) {$D_{1}$};
+\node[inner sep=1pt] at (1.52,1.7) {$E$};
+\end{tikzpicture}
+\end{center}
+\parthead{十、}
+证明：设四条直线为$a$、$b$、$c$、$d$.$\because$$a$与$b$相交于一点$p$，$\therefore$$a$、$b$确定一个平面$\pi$.$\because$四条直线不通过同一点，$\therefore$$c$、$d$中至少有一条不通过$p$，不妨设为$c$.$\because$$c$与$a$、$b$分别相交，交点不是$p$，$\therefore$$c$与$a$、$b$交于不同的两点$Q$、$R$.$\because$$Q$、$R$在平面$\pi$上，$\therefore$$c$在平面$\pi$上.$\because$$d$与$a$、$b$、$c$两两相交，$\therefore$$d$与$a$、$b$、$c$至少交于两个不同的点（否则$a$、$b$、$c$、$d$通过同一点）.$\because$这两点在平面$\pi$上，$\therefore$$d$在平面$\pi$上.$\therefore$四条直线在同一平面内.
+\end{document}

@@ -1,0 +1,302 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1963}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（8分）}
+已知$\mathrm{tg}\,\theta=\sqrt{2}$，求$\dfrac{\cos\theta+\sin\theta}{\cos\theta-\sin\theta}$的值.
+\parthead{二、（8分）}
+\subqn{（1）}求出复数$1+\sqrt{3}i$的模数和幅角.
+\subqn{（2）}在直角坐标系$XOY$所在的平面内，以$A$点表示复数$1+\sqrt{3}i$，把$OA$绕着$O$点按反时针方向旋转$150^{\circ}$，设$A$点到达的位置为$B$，写出$B$点所表示的复数的代数式.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\draw[->] (-2.2,0) -- (2.2,0);
+\draw[->] (0,-1.4) -- (0,2.0);
+\coordinate (O) at (0,0);
+\coordinate (A) at ({1.9*cos(60)},{1.9*sin(60)});
+\coordinate (B) at ({1.9*cos(210)},{1.9*sin(210)});
+\draw (O) -- (A); \draw (O) -- (B);
+\node[above right,inner sep=1pt] at (A) {$A$};
+\node[below left,inner sep=1pt] at (B) {$B$};
+\node[below right,inner sep=1pt] at (0.03,-0.03) {$O$};
+\node[below,inner sep=1pt] at (2.2,0) {$x$};
+\node[left,inner sep=1pt] at (0,2.0) {$y$};
+\end{tikzpicture}
+\end{center}
+\parthead{三、（6分）}
+如图$AB$为半圆的直径，$CD\perp AB$.已知：$AB=1$，$AC:CB=4:1$，求：$CD$.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\coordinate (A) at (-1.6,0); \coordinate (B) at (1.6,0);
+\coordinate (C) at (0.96,0); \coordinate (D) at (0.96,1.28);
+\draw (A) arc (180:0:1.6);
+\draw (A) -- (B); \draw (C) -- (D);
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (C) {$C$};
+\node[right,inner sep=1pt] at (1.02,1.3) {$D$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、（6分）}
+从二面角内任意一点向二面角的两个面作垂线，求证这两条垂线所决定的平面垂直于二面角的棱.（要求画图）
+\parthead{五、（8分）}
+利用下列常用对数表，计算$23.28^{-1.1}$.
+\begin{center}
+{\footnotesize
+对\quad 数\quad 表\par\vspace{4pt}
+\begin{tabular}{|c|*{10}{c}|*{9}{c}|}
+\hline
+$N$&0&1&2&3&4&5&6&7&8&9&1&2&3&4&5&6&7&8&9\\
+\hline
+23&3617&3636&3655&3674&3692&3711&3729&3747&3766&3784&2&4&6&7&9&11&13&15&17\\
+\hline
+24&3802&3820&3838&3856&3874&3892&3909&3927&3945&3962&2&4&5&7&9&11&12&14&16\\
+\hline
+25&3979&3997&4014&4031&4048&4065&4082&4099&4116&4133&2&3&5&7&9&10&12&14&15\\
+\hline
+\end{tabular}
+\par\vspace{10pt}
+反\quad 对\quad 数\quad 表\par\vspace{4pt}
+\begin{tabular}{|c|*{10}{c}|*{9}{c}|}
+\hline
+$m$&0&1&2&3&4&5&6&7&8&9&1&2&3&4&5&6&7&8&9\\
+\hline
+.48&3020&3027&3034&3041&3048&3055&3062&3069&3076&3083&1&2&3&4&4&5&6&6&6\\
+\hline
+.49&3090&3097&3105&3112&3119&3126&3133&3141&3148&3155&1&2&3&4&4&5&6&6&6\\
+\hline
+.50&3162&3170&3177&3184&3192&3199&3206&3214&3221&3228&1&2&3&4&4&5&6&7&7\\
+\hline
+\end{tabular}}
+\end{center}
+\parthead{六、（12分）}
+解方程：$\sin 3x-\sin x+\cos 2x=0$.
+\parthead{七、（12分）}
+用$1$、$2$、$3$、$4$、$7$、$9$组成没有重复数字的五位数，问：
+\subqn{（1）}这样的五位数一共有多少个？
+\subqn{（2）}在这些五位数中，有多少是偶数？
+\subqn{（3）}在这些五位数中，有多少个是$3$的倍数？
+\parthead{八、（14分）}
+解方程组：$\left\{\begin{aligned}&x^{2}-2xy-y^{2}=1\\&\sqrt{xy+3}=x\end{aligned}\right.$（限定在实数范围内）.
+\parthead{九、（10分）}
+如图，线段$CD$与$\odot O$相交于$A$、$B$两点，且$AC=BD$，又$CE$、$DF$分别与$\odot O$相切于$E$、$F$.求证：$\triangle OEC\cong\triangle OFD$.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (C) at (-2.6,0.55); \coordinate (D) at (2.6,0.55);
+\pgfmathsetmacro{\a}{acos(1.3/2.657)}
+\coordinate (E) at ({1.3*cos(107.3)},{1.3*sin(107.3)});
+\coordinate (F) at ({1.3*cos(-48.8)},{1.3*sin(-48.8)});
+\draw (O) circle (1.3);
+\draw (C) -- (D);
+\draw (C) -- (E); \draw (D) -- (F);
+\draw (C) -- (O); \draw (D) -- (O);
+\draw (E) -- (O); \draw (F) -- (O);
+\node[left,inner sep=1pt] at (C) {$C$};
+\node[right,inner sep=1pt] at (D) {$D$};
+\node[above,inner sep=1pt] at (E) {$E$};
+\node[below right,inner sep=1pt] at (F) {$F$};
+\node[below,inner sep=1pt] at (-0.05,-0.12) {$O$};
+\node[above,inner sep=1pt] at (-0.85,0.62) {$A$};
+\node[above,inner sep=1pt] at (0.95,0.62) {$B$};
+\end{tikzpicture}
+\end{center}
+\parthead{十、（16分）}
+如图，半径为$1$的球，内切于圆锥（即直圆锥）.已知圆锥的母线与底面的夹角是$2\theta$.
+\subqn{（1）}求证圆锥的母线与底面半径的和是$\dfrac{2}{\mathrm{tg}\,\theta\cdot(1-\mathrm{tg}^{2}\theta)}$.
+\subqn{（2）}求证圆锥的全面积是$\dfrac{2\pi}{\mathrm{tg}^{2}\theta\cdot(1-\mathrm{tg}^{2}\theta)}$.
+\subqn{（3）}当$\theta$是什么值的时候，圆锥的全面积最小？（$\theta$用反三角函数表示）.
+（图中$V$是圆锥的顶点，$VB$是母线，$O$是球心，$A$是球和圆锥底面的切点）
+\begin{center}
+\begin{tikzpicture}[scale=1.35, line width=0.6pt]
+\coordinate (V) at (0,2.556); \coordinate (A) at (0,0);
+\coordinate (B) at (-2.145,0); \coordinate (B2) at (2.145,0);
+\coordinate (O) at (0,1);
+\draw (V) -- (B); \draw (V) -- (B2);
+\draw (B) arc (180:360:2.145 and 0.46);
+\draw[dashed] (B) arc (180:0:2.145 and 0.46);
+\draw (O) circle (1);
+\draw[dashed] (V) -- (A);
+\draw[dashed] (B) -- (B2);
+\coordinate (Cp) at (-0.766,1.643);
+\draw[dashed] (O) -- (Cp); \draw[dashed] (O) -- (B);
+\draw (B) ++(0.45,0) arc (0:50:0.45);
+\node[above,inner sep=1pt] at (V) {$V$};
+\node[left,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (0.08,1) {$O$};
+\node[above left,inner sep=1pt] at (-0.82,1.7) {$C$};
+\node[inner sep=1pt] at (-1.5,0.13) {\scriptsize $2\theta$};
+\end{tikzpicture}
+\end{center}
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{一、}
+$-3-2\sqrt{2}$.
+\parthead{二、}
+\subqn{（1）}模数$2$，幅角的主值$60^{\circ}$，幅角是$k\cdot360^{\circ}+60^{\circ}$（$k\in\symbfup{Z}$）.
+\subqn{（2）}$-\sqrt{3}-i$.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\draw[->] (-2.2,0) -- (2.2,0);
+\draw[->] (0,-1.4) -- (0,2.0);
+\coordinate (O) at (0,0);
+\coordinate (A) at ({1.9*cos(60)},{1.9*sin(60)});
+\coordinate (B) at ({1.9*cos(210)},{1.9*sin(210)});
+\draw (O) -- (A); \draw (O) -- (B);
+\node[above right,inner sep=1pt] at (A) {$A$};
+\node[below left,inner sep=1pt] at (B) {$B$};
+\node[below right,inner sep=1pt] at (0.03,-0.03) {$O$};
+\node[below,inner sep=1pt] at (2.2,0) {$x$};
+\node[left,inner sep=1pt] at (0,2.0) {$y$};
+\end{tikzpicture}
+\end{center}
+\parthead{三、}
+$\dfrac{2}{5}$.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\coordinate (A) at (-1.6,0); \coordinate (B) at (1.6,0);
+\coordinate (C) at (0.96,0); \coordinate (D) at (0.96,1.28);
+\draw (A) arc (180:0:1.6);
+\draw (A) -- (B); \draw (C) -- (D);
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (C) {$C$};
+\node[right,inner sep=1pt] at (1.02,1.3) {$D$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、}
+设二面角的棱为$AB$，两个面为$M$、$N$，$P$为二面角内一点，作$PC\perp$平面$M$于$C$，$PD\perp$平面$N$于$D$.
+
+$\because PC\perp$平面$M$，$AB$在平面$M$内，$\therefore PC\perp AB$（直线垂直于平面，则垂直于平面内一切直线）.
+
+$\because PD\perp$平面$N$，$AB$在平面$N$内，$\therefore PD\perp AB$（同上）.
+
+$\because PC$、$PD$相交于$P$且不共线（两面相交，垂线方向不同），$AB$垂直于$PC$、$PD$，$\therefore AB\perp$平面$PCD$（直线垂直于平面内两条相交直线），即平面$PCD$垂直于棱$AB$.
+\begin{center}
+\begin{tikzpicture}[scale=1.3, line width=0.6pt]
+\coordinate (Ea) at (-2.6,-1.3); \coordinate (Eb) at (-1.15,-0.15);
+\coordinate (P) at (0.85,1.0); \coordinate (C) at (0.85,-0.55);
+\coordinate (D) at (-1.35,1.0); \coordinate (F) at (-1.7,-0.55);
+\draw (Ea) -- (2.4,-1.3) -- (3.3,-0.15) -- (1.1,-0.15);
+\draw[dashed] (1.1,-0.15) -- (Eb);
+\draw (Ea) -- (Eb);
+\draw (Ea) -- (-2.05,1.15) -- (-0.85,2.05) -- (Eb);
+\draw (P) -- (C); \draw (P) -- (D); \draw (D) -- (F); \draw (F) -- (C);
+\node[right,inner sep=1pt] at (P) {$P$};
+\node[below,inner sep=1pt] at (C) {$C$};
+\node[above,inner sep=1pt] at (D) {$D$};
+\node[below left,inner sep=1pt] at (Ea) {$A$};
+\node[inner sep=1pt] at (-0.82,0.12) {$B$};
+\node[inner sep=1pt] at (1.9,-1.0) {$M$};
+\node[inner sep=1pt] at (-1.88,0.85) {$N$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+$0.03135$.
+\parthead{六、}
+$x=n\pi\pm\dfrac{\pi}{4}$，$x=n\pi+(-1)^{n+1}\cdot\dfrac{\pi}{6}$（$n\in\symbfup{Z}$）.
+\parthead{七、}
+\subqn{（1）}$720$个.
+\subqn{（2）}$240$个.
+\subqn{（3）}$120$个.
+\parthead{八、}
+$\begin{cases}x=1\\y=-2\end{cases}$及$\begin{cases}x=\dfrac{3\sqrt{2}}{2}\\y=\dfrac{\sqrt{2}}{2}\end{cases}$.
+\parthead{九、}
+$\because CE$切$\odot O$于$E$，$CAB$是割线，$\therefore CE^{2}=CA\cdot CB$（切割线定理）.
+
+$\because DF$切$\odot O$于$F$，$DBA$是割线，$\therefore DF^{2}=DB\cdot DA$（切割线定理）.
+
+$\because CA=BD$，$CB=CA+AB$，$DA=DB+BA$，$\therefore CE^{2}=DF^{2}$，$CE=DF$.
+
+$\because OE=OF$，$\angle CEO=\angle DFO=90^{\circ}$（半径垂直于切线），$\therefore\triangle OEC\cong\triangle OFD$（直角三角形斜边、直角边对应相等）.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (C) at (-2.6,0.55); \coordinate (D) at (2.6,0.55);
+\coordinate (E) at ({1.3*cos(107.3)},{1.3*sin(107.3)});
+\coordinate (F) at ({1.3*cos(-48.8)},{1.3*sin(-48.8)});
+\draw (O) circle (1.3);
+\draw (C) -- (D);
+\draw (C) -- (E); \draw (D) -- (F);
+\draw (C) -- (O); \draw (D) -- (O);
+\draw (E) -- (O); \draw (F) -- (O);
+\node[left,inner sep=1pt] at (C) {$C$};
+\node[right,inner sep=1pt] at (D) {$D$};
+\node[above,inner sep=1pt] at (E) {$E$};
+\node[below right,inner sep=1pt] at (F) {$F$};
+\node[below,inner sep=1pt] at (-0.05,-0.12) {$O$};
+\node[above,inner sep=1pt] at (-0.85,0.62) {$A$};
+\node[above,inner sep=1pt] at (0.95,0.62) {$B$};
+\end{tikzpicture}
+\end{center}
+\parthead{十、}
+设底面半径为$r$，母线为$l$，$C$为母线$VB$与球的切点，连接$OA$、$OB$、$OC$.
+
+$\because OA\perp$底面，$OC\perp VB$（半径垂直于切线），$OA=OC=1$，$OB$公共，$\therefore\triangle OAB\cong\triangle OCB$，$\angle OBA=\theta$.
+
+$\because r=AB=\mathrm{ctg}\,\theta$，$l=VB=\dfrac{r}{\cos 2\theta}$，$\therefore l+r=\dfrac{\mathrm{ctg}\,\theta(1+\cos 2\theta)}{\cos 2\theta}=\dfrac{2}{\mathrm{tg}\,\theta\cdot(1-\mathrm{tg}^{2}\theta)}$.
+
+$\because$全面积$=\pi rl+\pi r^{2}=\pi r(l+r)$，$\therefore$全面积$=\dfrac{2\pi}{\mathrm{tg}^{2}\theta\cdot(1-\mathrm{tg}^{2}\theta)}$.
+
+$\because\mathrm{tg}^{2}\theta(1-\mathrm{tg}^{2}\theta)=-\left(\mathrm{tg}^{2}\theta-\dfrac{1}{2}\right)^{2}+\dfrac{1}{4}\leqslant\dfrac{1}{4}$，$\therefore$当$\mathrm{tg}^{2}\theta=\dfrac{1}{2}$，即$\theta=\mathrm{arc\,tg}\,\dfrac{\sqrt{2}}{2}$时，全面积最小.
+\begin{center}
+\begin{tikzpicture}[scale=1.35, line width=0.6pt]
+\coordinate (V) at (0,2.556); \coordinate (A) at (0,0);
+\coordinate (B) at (-2.145,0); \coordinate (B2) at (2.145,0);
+\coordinate (O) at (0,1);
+\draw (V) -- (B); \draw (V) -- (B2);
+\draw (B) arc (180:360:2.145 and 0.46);
+\draw[dashed] (B) arc (180:0:2.145 and 0.46);
+\draw (O) circle (1);
+\draw[dashed] (V) -- (A);
+\draw[dashed] (B) -- (B2);
+\coordinate (Cp) at (-0.766,1.643);
+\draw[dashed] (O) -- (Cp); \draw[dashed] (O) -- (B);
+\draw (B) ++(0.45,0) arc (0:50:0.45);
+\node[above,inner sep=1pt] at (V) {$V$};
+\node[left,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (0.08,1) {$O$};
+\node[above left,inner sep=1pt] at (-0.82,1.7) {$C$};
+\node[inner sep=1pt] at (-1.5,0.13) {\scriptsize $2\theta$};
+\end{tikzpicture}
+\end{center}
+\end{document}

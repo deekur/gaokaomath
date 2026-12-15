@@ -1,0 +1,129 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1954}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每题满分五分）}
+\cqn{甲}化简$\left[(a^{-\frac{3}{2}}\cdot b^{2})^{-1}\cdot(a\cdot b^{-3})^{\frac{1}{2}}\cdot\left(b^{\frac{1}{2}}\right)^{7}\right]^{\frac{1}{3}}$.
+\cqn{乙}解$\dfrac{1}{6}\log x=\dfrac{1}{3}\log a+2\log b+\log c$.
+\cqn{丙}用二项式定理计算$(3.02)^{4}$，使误差小于千分之一.
+\cqn{丁}试证直角三角形弦上半圆的面积，等于勾上半圆与股上半圆面积的总和.
+\cqn{戊}已知球的半径等于$r$，试求内接正方体的体积.
+\cqn{己}已知$a$是三角形的一边，$\beta$及$\gamma$是这边的两邻角. 试求另外一边$b$的计算公式.
+\parthead{二、（本题18分）}
+描绘$y=3x^{2}-7x-1$的图象，并按下列条件分别求$x$的值所在的范围：
+\subqn{\eqlabel{i}}$y>0$；
+\subqn{\eqlabel{ii}}$y<0$.
+\parthead{三、（本题17分）}
+假设两圆互相外切，求证用联心线做直径的圆，必与前两圆的外公切线相切.
+\parthead{四、（本题17分）}
+试由$\dfrac{1+\tan x}{1-\tan x}=1+\sin 2x$，求$x$的通值.
+\parthead{五、（本题18分）}
+有一直圆锥，另外有一与它同底同高的直圆柱. 假设$a$是圆锥的全面积，$a'$是圆柱的全面积，试求圆锥的高与元线的比值.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\cqn{甲}$\sqrt[3]{a^{2}}$.
+\cqn{乙}$x=a^{2}b^{12}c^{6}$.
+\cqn{丙}$83.181$或$83.182$.
+\cqn{丁}证明：设直角三角形的勾为$a$，股为$b$，弦为$c$. $\because$勾上半圆面积为$\dfrac{1}{2}\pi\left(\dfrac{a}{2}\right)^{2}=\dfrac{1}{8}\pi a^{2}$，股上半圆面积为$\dfrac{1}{2}\pi\left(\dfrac{b}{2}\right)^{2}=\dfrac{1}{8}\pi b^{2}$，弦上半圆面积为$\dfrac{1}{2}\pi\left(\dfrac{c}{2}\right)^{2}=\dfrac{1}{8}\pi c^{2}$，$\therefore$勾上半圆与股上半圆面积的总和为$\dfrac{1}{8}\pi(a^{2}+b^{2})$. $\because a^{2}+b^{2}=c^{2}$（勾股定理），$\therefore\dfrac{1}{8}\pi(a^{2}+b^{2})=\dfrac{1}{8}\pi c^{2}$，$\therefore$弦上半圆的面积等于勾上半圆与股上半圆面积的总和.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (B) at (0,0);
+\coordinate (C) at (2.2,0);
+\coordinate (A) at (2.2,2.9);
+\draw (B) -- (C) -- (A) -- cycle;
+\draw (1.1,0) ++(180:1.1) arc[start angle=180, end angle=360, radius=1.1];
+\draw (2.2,1.45) ++(-90:1.45) arc[start angle=-90, end angle=90, radius=1.45];
+\draw (1.1,1.45) ++(52.85:1.82) arc[start angle=52.85, end angle=232.85, radius=1.82];
+\node[below left] at (B) {$B$};
+\node[inner sep=1pt] at (2.48,-0.22) {$C$};
+\node[above] at (A) {$A$};
+\node[below] at (1.1,0) {$a$};
+\node[right] at (2.2,1.45) {$b$};
+\node[above left] at (0.95,1.55) {$c$};
+\end{tikzpicture}
+\end{center}
+\cqn{戊}$\dfrac{8\sqrt{3}}{9}r^{3}$.
+\cqn{己}$b=\dfrac{a\sin\beta}{\sin(\beta+\gamma)}$.
+\parthead{二、}
+图象如下图.
+\begin{center}
+\begin{tikzpicture}[scale=0.62, line width=0.6pt]
+\draw[->] (-0.7,0) -- (3.6,0) node[below] {$x$};
+\draw[->] (0,-5.9) -- (0,0.9) node[left] {$y$};
+\foreach \x in {1,2,3} \draw (\x,0) -- (\x,0.18) node[below=2pt] {$\x$};
+\foreach \y in {-1,-2,-3,-4,-5} \draw (0,\y) -- (0.18,\y) node[left=2pt] {$\y$};
+\node[below left] at (0,0) {$0$};
+\draw[dashed] (1.167,-5.6) -- (1.167,0.6) node[above] {$x=\dfrac{7}{6}$};
+\draw[domain=-0.35:2.75,samples=100] plot (\x,{3*\x*\x-7*\x-1});
+\node[below right] at (1.167,-5.083) {$\left(\dfrac{7}{6},-\dfrac{61}{12}\right)$};
+\end{tikzpicture}
+\end{center}
+\subqn{\eqlabel{i}}$x<\dfrac{7-\sqrt{61}}{6}$或$x>\dfrac{7+\sqrt{61}}{6}$；
+\subqn{\eqlabel{ii}}$\dfrac{7-\sqrt{61}}{6}<x<\dfrac{7+\sqrt{61}}{6}$.
+\parthead{三、}
+证明：设两圆的圆心为$A$、$B$，$CD$为其一条外公切线，切点为$C$、$D$. $\because AC\perp CD$，$BD\perp CD$（半径垂直于切线），$\therefore AC\parallel BD$，$ABCD$为梯形. 过联心线$AB$的中点$M$作$MN\perp CD$，垂足为$N$. $\because MN$是梯形$ABCD$的中位线，$\therefore MN=\dfrac{AC+BD}{2}=\dfrac{AB}{2}$（两圆外切，联心线长等于两半径之和）. $\because MN\perp CD$且$MN$等于以$AB$为直径的圆的半径，$\therefore$以$AB$为直径的圆与外公切线$CD$相切于$N$. 同理可证这圆与另一条外公切线也相切.
+\begin{center}
+\begin{tikzpicture}[scale=1.05, line width=0.6pt]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3.1,0);
+\coordinate (C) at (0.581,1.914);
+\coordinate (D) at (3.419,1.053);
+\coordinate (M) at (1.55,0);
+\coordinate (N) at (2.0,1.483);
+\draw (A) circle[radius=2];
+\draw (B) circle[radius=1.1];
+\draw (A) -- (B);
+\draw (A) -- (C);
+\draw (B) -- (D);
+\draw (C) -- (D);
+\draw (M) -- (N);
+\node[below] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[above right] at (D) {$D$};
+\node[below] at (M) {$M$};
+\node[above] at (N) {$N$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、}
+$x=-\dfrac{\pi}{4}+n\pi$，$x=n\pi$，其中$n\in\symbfup{Z}$.
+\parthead{五、}
+$\dfrac{2}{8a^{2}-4aa'+a'^{2}}\left[aa'\pm(2a-a')\sqrt{a(2a-a')}\right]$，其中$2a-a'\geqslant 0$.
+\end{document}

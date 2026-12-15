@@ -1,0 +1,192 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1961}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（本题满分共40分，（1）至（4）小题各6分，（5）至（6）小题各8分）}
+\subqn{（1）}求$(2-x)^{10}$展开式里$x^{7}$的系数.
+\subqn{（2）}解方程：$2\lg x=\lg(x+12)$.
+（注）$\lg$是以$10$为底的对数的符号.
+\subqn{（3）}求函数$y=\dfrac{\sqrt{x-1}}{x-5}$的自变量$x$的允许值的范围.
+\subqn{（4）}求$\sin\dfrac{\pi}{12}\sin\dfrac{5\pi}{12}$的值.
+\subqn{（5）}一个水平放着的圆柱形排水管，内半径是$12$厘米.排水管的圆截面上被水淹没部分的弧含有$150^{\circ}$（如图）.求这个截面上有水部分的面积.（取$\pi=3.14$）.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at ({1.6*cos(195)},{1.6*sin(195)});
+\coordinate (B) at ({1.6*cos(-15)},{1.6*sin(-15)});
+\draw (O) circle (1.6);
+\begin{scope}
+\clip (O) circle (1.6);
+\clip (-1.7,-1.7) rectangle (1.7,{1.6*sin(195)});
+\foreach \y/\off in {-0.66/0,-0.84/0.24,-1.02/0,-1.2/0.24,-1.38/0} {
+  \foreach \x in {-1.4,-0.92,-0.44,0.04,0.52,1.0} {\draw (\x+\off,\y) -- (\x+\off+0.27,\y);}
+}
+\end{scope}
+\draw (A) -- (B);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (0,0) ++(195:0.13) arc (195:345:0.13);
+\node[above,inner sep=1pt] at (0,0.04) {$O$};
+\node[left,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (0,-1.62) {$C$};
+\node[inner sep=1pt] at (0,-0.28) {\footnotesize $150^{\circ}$};
+\end{tikzpicture}
+\end{center}
+\subqn{（6）}已知$\triangle ABC$的一边$BC$在平面$N$内，$\triangle ABC$所在的平面与平面$N$组成二面角$\alpha$（$\alpha<90^{\circ}$）.从$A$点作平面$N$的垂线$AA'$，$A'$是垂足.设$\triangle ABC$的面积是$S$.求证：$\triangle A'BC$的面积是$S\cdot\cos\alpha$.
+\parthead{二、（16分）}
+一个机器制造厂的三年生产计划，每年比上一年增产机器的台数相同.如果第三年比原计划多生产$1$千台，那末每年比上一年增长的百分数就相同，而且第三年生产的台数恰等于原计划三年生产总台数的一半.原计划每年各生产机器多少台？
+\parthead{三、（15分）}
+有一块圆环形的铁皮，它的内半径是$45$厘米，外半径是$75$厘米，用它的五分之一（如图中的阴影部分），作圆台形水桶的侧面.这个水桶的容积是多少立方厘米？
+\begin{center}
+\begin{tikzpicture}[scale=1.35, line width=0.6pt]
+\begin{scope}
+\clip (0,0) -- (108:1.7) arc (108:180:1.7) -- cycle;
+\foreach \y in {-1.53,-1.35,...,1.62} {\draw (-1.8,\y) -- (0.2,\y);}
+\end{scope}
+\fill[white] (0,0) circle (1.02);
+\draw (0,0) circle (1.7);
+\draw (0,0) circle (1.02);
+\draw (108:1.02) -- (108:1.7);
+\draw[dashed] (108:1.02) -- (0,0);
+\draw (-1.02,0) -- (-1.7,0);
+\draw[dashed,->] (0,0) -- (-1.02,0);
+\draw[<->] (0,-0.3) -- (-1.7,-0.3);
+\node[inner sep=1pt] at (-0.5,0.22) {\scriptsize $45$厘米};
+\node[inner sep=1pt] at (-0.32,-0.55) {\scriptsize $75$厘米};
+\end{tikzpicture}
+\end{center}
+\parthead{四、（15分）}
+在平地上有$A$、$B$两点.$A$在山的正东，$B$在山的东南，且在$A$的西$65^{\circ}$南$300$米的地方.在$A$测得山顶的仰角是$30^{\circ}$，求山高.
+（$\sin70^{\circ}=0.940$，精确到$10$米）.
+\parthead{五、（14分）}
+下面甲、乙两题选作一题.
+\cqn{甲}$k$是什么实数的时候，方程$x^{2}-2(k+3)x+3k^{2}+1=0$有实数根？
+\cqn{乙}设方程$8x^{2}-(8\sin\alpha)x+2+\cos2\alpha=0$的两个根相等，求$\alpha$.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{一、}
+\subqn{（1）}$-960$.
+\subqn{（2）}$x=4$.
+\subqn{（3）}$x\geqslant1$且$x\neq5$.
+\subqn{（4）}$\dfrac{1}{4}$.
+\subqn{（5）}$60\pi-36\approx152.4$平方厘米.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at ({1.6*cos(195)},{1.6*sin(195)});
+\coordinate (B) at ({1.6*cos(-15)},{1.6*sin(-15)});
+\draw (O) circle (1.6);
+\begin{scope}
+\clip (O) circle (1.6);
+\clip (-1.7,-1.7) rectangle (1.7,{1.6*sin(195)});
+\foreach \y/\off in {-0.66/0,-0.84/0.24,-1.02/0,-1.2/0.24,-1.38/0} {
+  \foreach \x in {-1.4,-0.92,-0.44,0.04,0.52,1.0} {\draw (\x+\off,\y) -- (\x+\off+0.27,\y);}
+}
+\end{scope}
+\draw (A) -- (B);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (0,0) ++(195:0.13) arc (195:345:0.13);
+\node[above,inner sep=1pt] at (0,0.04) {$O$};
+\node[left,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (B) {$B$};
+\node[below,inner sep=1pt] at (0,-1.62) {$C$};
+\node[inner sep=1pt] at (0,-0.28) {\footnotesize $150^{\circ}$};
+\end{tikzpicture}
+\end{center}
+\subqn{（6）}证明：过$A$作$AD\perp BC$于$D$，连接$A'D$. $\because AA'\perp$平面$N$，$BC$在平面$N$内，$\therefore AA'\perp BC$. $\because AD\perp BC$，$\therefore BC\perp$平面$AA'D$（直线与平面垂直的判定定理），$\therefore BC\perp A'D$. $\because AD$、$A'D$分别是二面角$\alpha$的两个面内垂直于棱$BC$的直线，$\therefore\angle ADA'=\alpha$（二面角的平面角的定义）. $\because\triangle ABC$的面积$S=\dfrac{1}{2}BC\cdot AD$，$\triangle A'BC$的面积为$\dfrac{1}{2}BC\cdot A'D$，$A'D=AD\cos\alpha$，$\therefore\triangle A'BC$的面积是$S\cdot\cos\alpha$.
+\begin{center}
+\begin{tikzpicture}[scale=1.3, line width=0.6pt]
+\coordinate (B) at (0.4,0.55);
+\coordinate (C) at (3.4,1.35);
+\coordinate (A) at (1.7,3.1);
+\coordinate (Ap) at (1.15,1.15);
+\coordinate (D) at (1.62,0.88);
+\draw (-0.7,-0.5) -- (3.1,-0.5) -- (4.3,1.9) -- (0.5,1.9) -- cycle;
+\draw (B) -- (C);
+\draw (A) -- (B);
+\draw (A) -- (C);
+\draw (A) -- (D);
+\draw[dashed] (A) -- (Ap);
+\draw[dashed] (Ap) -- (D);
+\draw[dashed] (Ap) -- (B);
+\draw[dashed] (Ap) -- (C);
+\node[below left,inner sep=1pt] at (B) {$B$};
+\node[right,inner sep=1pt] at (C) {$C$};
+\node[above,inner sep=1pt] at (A) {$A$};
+\node[inner sep=1pt] at (1.02,1.5) {$A'$};
+\node[below right,inner sep=1pt] at (D) {$D$};
+\node[inner sep=1pt] at (3.85,0.15) {$N$};
+\node[inner sep=1pt] at (1.9,1.44) {$\alpha$};
+\end{tikzpicture}
+\end{center}
+\parthead{二、}
+第一年$4$千台、第二年$6$千台、第三年$8$千台.
+\parthead{三、}
+$1764\sqrt{6}\pi$立方厘米.
+\parthead{四、}
+约$230$米.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (C) at (0,0);
+\coordinate (A) at (3.2,0);
+\coordinate (B) at (2.1,-1.55);
+\coordinate (D) at (0,1.85);
+\draw (C) -- (A) -- (B) -- cycle;
+\draw (C) -- (D);
+\draw[dashed] (D) -- (A);
+\draw (0.55,0) arc (0:-36:0.55);
+\draw (3.2,0) ++(180:0.55) arc (180:216:0.55);
+\draw (3.2,0) ++(180:0.8) arc (180:160:0.8);
+\node[left,inner sep=1pt] at (C) {$C$};
+\node[right,inner sep=1pt] at (A) {$A$};
+\node[below,inner sep=1pt] at (B) {$B$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[inner sep=1pt] at (0.78,-0.28) {$45^{\circ}$};
+\node[inner sep=1pt] at (2.42,-0.32) {$65^{\circ}$};
+\node[inner sep=1pt] at (2.26,0.3) {$30^{\circ}$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+\cqn{甲}$-1\leqslant k\leqslant4$.
+\cqn{乙}$\alpha=n\pi\pm\dfrac{\pi}{3}$，其中$n\in\symbfup{Z}$.
+\end{document}

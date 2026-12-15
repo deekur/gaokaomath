@@ -1,0 +1,107 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1953}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每题3分）}
+\cqn{甲}解：$\dfrac{x+1}{x-1}+\dfrac{x-1}{x+1}=\dfrac{10}{3}$.
+\cqn{乙}若$3x^{2}+kx+12=0$有等根，求$k=?$
+\cqn{丙}$\begin{vmatrix}3&-1&1\\2&4&6\\7&0&5\end{vmatrix}=?$
+\cqn{丁}求$\lg\dfrac{300}{7}+\lg\dfrac{700}{3}+\lg 1$.
+\cqn{戊}求$\mathrm{tg}\,870^\circ$.
+\cqn{己}若$\cos 2x=\dfrac{1}{2}$，求$x$之值.
+\cqn{庚}三角形相似的条件如何？（把知道的写出来）
+\cqn{辛}长方体之长、宽、高各为$12$寸，$3$寸，$4$寸，求对角线长.
+\cqn{壬}直三棱柱之高为$6$寸，底面三边之长为$3$寸、$4$寸、$5$寸，求体积.
+\cqn{癸}球之表面积为$36\pi$方寸，求体积.
+\parthead{二、（18分）}
+解：$\left\{\begin{array}{l}x^{2}-2xy+3y^{2}=9\\4x^{2}-5xy+6y^{2}=30\end{array}\right.$\hspace{8em}\begin{tabular}[c]{l}(1)\\[10pt](2)\end{tabular}
+\parthead{三、（16分）}
+\cqn{甲}化简：$\sqrt{\dfrac{12}{25}}+\sqrt[4]{90000}+\sqrt[6]{\dfrac{64}{27}}$.
+\cqn{乙}求：$\left(2x^{3}+\dfrac{1}{x}\right)^{12}$之展开式中常数项.
+\parthead{四、（18分）}
+锐角$\triangle ABC$的三高线为$AD$、$BE$、$CF$，垂心为$H$，求证$HD$平分$\angle EDF$.
+\parthead{五、（18分）}
+已知三角形二角为$45^\circ$、$60^\circ$，夹边之长为$1$尺，求最小边之长及三角形面积.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\cqn{甲}$x=\pm 2$.
+\cqn{乙}$k=\pm 12$.
+\cqn{丙}$0$.
+\cqn{丁}$4$.
+\cqn{戊}$-\dfrac{\sqrt{3}}{3}$.
+\cqn{己}$x=n\pi\pm\dfrac{\pi}{6}$，其中$n\in\symbfup{Z}$.
+\cqn{庚}两三角形中有两角对应相等；两三角形中两边成比例，夹角相等；两三角形中三边对应成比例；两三角形中两边对应成比例，两边之一的对角相等，另一边所对的角同锐或同钝；两三角形的边分别相平行或垂直，则相似.
+\cqn{辛}$13$寸.
+\cqn{壬}$36$立方寸.
+\cqn{癸}$36\pi$立方寸.
+\parthead{二、}
+$\begin{cases}x_{1}=-\dfrac{4}{3}\sqrt{3}\\y_{1}=\dfrac{\sqrt{3}}{3}\end{cases}$，$\begin{cases}x_{2}=\dfrac{4}{3}\sqrt{3}\\y_{2}=-\dfrac{\sqrt{3}}{3}\end{cases}$，$\begin{cases}x_{3}=3\\y_{3}=2\end{cases}$，$\begin{cases}x_{4}=-3\\y_{4}=-2\end{cases}$.
+\parthead{三、}
+\cqn{甲}$\dfrac{166\sqrt{3}}{15}$.
+\cqn{乙}$1760$.
+\parthead{四、}
+证明：连接$DE$，$DF$. $\because\angle BFH=\angle BDH=90^\circ$，$\therefore B$、$D$、$H$、$F$四点共圆，$\therefore\angle FDH=\angle FBH$（同弧所对的圆周角相等）. $\because\angle CEH=\angle CDH=90^\circ$，$\therefore C$、$D$、$H$、$E$四点共圆，$\therefore\angle EDH=\angle ECH$（同弧所对的圆周角相等）. $\because\angle BFC=\angle BEC=90^\circ$，$\therefore B$、$C$、$E$、$F$四点共圆，$\therefore\angle FBH=\angle ECH$（同弧所对的圆周角相等）. $\because\angle FDH=\angle FBH$，$\angle EDH=\angle ECH$，$\angle FBH=\angle ECH$，$\therefore\angle FDH=\angle EDH$，$HD$平分$\angle EDF$.
+\begin{center}
+\begin{tikzpicture}[scale=1.35, line width=0.6pt]
+\coordinate (A) at (1.9,3.4);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.4,0);
+\coordinate (D) at (1.9,0);
+\coordinate (E) at (2.856,2.1);
+\coordinate (F) at (1.047,1.874);
+\coordinate (H) at (1.9,1.397);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+\draw (B) -- (E);
+\draw (C) -- (F);
+\draw (D) -- (E);
+\draw (D) -- (F);
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[right] at (E) {$E$};
+\node[left] at (F) {$F$};
+\node[inner sep=1pt] at (1.6,1.33) {$H$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+最小边之长为$\sqrt{3}-1$尺，面积为$\dfrac{3-\sqrt{3}}{4}$平方尺.
+\end{document}

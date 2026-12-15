@@ -1,0 +1,106 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1955}年暑期招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每题满分7分）}
+\cqn{甲}以二次方程$x^{2}-3x-1=0$的两根的平方为两根作一二次方程.
+\cqn{乙}等腰三角形一腰的长是底边的$4$倍，求这三角形各角的余弦.
+\cqn{丙}已知正四棱锥底边的长为$a$，侧棱与底面的交角为$45^\circ$，求这棱锥的高.
+\cqn{丁}写出：二面角的平面角的定义.
+\parthead{二、（本题满分18分）}
+求$b$、$c$、$d$的值，使多项式$x^{3}+bx^{2}+cx+d$适合下列三条件：
+\subqn{(1)}被$x-1$整除，
+\subqn{(2)}被$x-3$除时余$2$，
+\subqn{(3)}被$x+2$除与被$x-2$除时余数相等.
+\parthead{三、（本题满分18分）}
+由直角三角形勾上一点$D$作弦$AB$的垂线，交弦于$E$、股的延长线于$F$、外接圆于$G$，求证：$EG$为$EA$与$EB$的比例中项又为$ED$与$EF$的比例中项.
+\parthead{四、（本题满分18分）}
+解方程$\cos 2x=\cos x+\sin x$，求$x$的通值.
+\parthead{五、（本题满分18分）}
+一三角形三边的长成等差级数，其周长为$12$尺，面积为$6$平方尺，求证这三角形为一直角三角形.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\cqn{甲}$y^{2}-11y+1=0$.
+\cqn{乙}顶角的余弦为$\dfrac{31}{32}$，底角的余弦为$\dfrac{1}{8}$.
+\cqn{丙}$\dfrac{1}{2}\sqrt{2}a$.
+\cqn{丁}从已知二面角的棱上任一点，在它的两个面上作棱的垂线，这两条垂线所夹的角叫做它的平面角.
+\parthead{二、}
+$b=-2$，$c=-4$，$d=5$.
+\parthead{三、}
+证明：连接$GA$，$GB$. $\because AB$是外接圆的直径，$\therefore\angle AGB=90^\circ$. $GE\perp AB$为$\triangle AGB$斜边上的高，$\therefore GE^{2}=AE\cdot BE$（射影定理），$GE$是$EA$与$EB$的比例中项.
+\begin{center}
+\begin{tikzpicture}[scale=0.7, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-2.1,0);
+\coordinate (B) at (2.1,0);
+\coordinate (E) at (-0.62,0);
+\coordinate (G) at (-0.62,2.006);
+\coordinate (F) at (-0.62,5.01);
+\coordinate (C) at (1.144,1.761);
+\coordinate (D) at (-0.62,0.803);
+\draw (A) arc (180:0:2.1);
+\draw (A) -- (B);
+\draw (A) -- (C);
+\draw (F) -- (B);
+\draw (F) -- (E);
+\draw[dashed] (G) -- (A);
+\draw[dashed] (G) -- (B);
+\draw[line width=0.5pt] (-0.48,0) -- (-0.48,0.14) -- (-0.62,0.14);
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below] at (E) {$E$};
+\node[above] at (F) {$F$};
+\node[above right] at (C) {$C$};
+\node[left, xshift=-8pt] at (G) {$G$};
+\node[left, yshift=3pt] at (D) {$D$};
+\end{tikzpicture}
+\end{center}
+{\linespread{1.5}\selectfont
+$\because\angle AED=\angle FEB=90^\circ$，$\angle DAE$与$\angle ABC$互余，$\angle BFE$与$\angle ABC$互余，$\therefore\angle DAE=\angle BFE$，$\triangle DAE\sim\triangle BFE$，$\dfrac{AE}{FE}=\dfrac{ED}{EB}$，$AE\cdot EB=ED\cdot FE$. $\because AE\cdot EB=ED\cdot FE$，$AE\cdot EB=GE^{2}$，$\therefore GE^{2}=ED\cdot EF$，$GE$是$ED$与$EF$的比例中项.\par}
+\parthead{四、}
+$x=n\pi-\dfrac{\pi}{4}$，$x=2n\pi$，$x=2n\pi-\dfrac{\pi}{2}$，其中$n\in\symbfup{Z}$.
+\clearpage
+\parthead{五、}
+证明：设三边长为$x-d$、$x$、$x+d$（尺），$d\ge 0$. 由周长为$12$尺，得$(x-d)+x+(x+d)=12$，即$x=4$. 半周长为$6$尺，由海伦公式得
+\[
+\sqrt{6(2+d)\cdot 2\cdot(2-d)}=6,
+\]
+两边平方得$12(4-d^{2})=36$，故$d^{2}=1$，$d=1$. 于是三边长为$3$尺、$4$尺、$5$尺. $\because 3^{2}+4^{2}=5^{2}$，$\therefore$这三角形为直角三角形.
+\end{document}

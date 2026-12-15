@@ -1,0 +1,251 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}\renewcommand{\parallel}{\mathrel{/\!/}}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\cqne}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold}\hspace{0.3em}#1、}}\hspace{0.2em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1964}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（6分）}
+化简
+\[
+\dfrac{\sqrt[3]{3^{-\frac{3}{2}}\left(-\dfrac{1}{3}\right)^{-3}}}{(\sqrt{3}-1)^{2}}.
+\]
+\parthead{二、（10分）}
+甲乙两人位于河南岸的$O$点，河的正北方向有一建筑物$P$，甲向东走，乙向西走，已知甲比乙每分钟多走$a$米，$10$分钟后甲望见建筑物在北偏西$\alpha$度，乙望见建筑物在北偏东$\beta$度，求$P$、$O$之间的距离.
+\parthead{三、（10分）}
+求$x^{4}+1=0$的四个根，并证明它的四个根为一个正方形的四个顶点.
+\parthead{四、（12分）}
+已知$A$、$B$、$C$为三角形的内角，求证$\cos A=\dfrac{\sin^{2}B+\sin^{2}C-\sin^{2}A}{2\sin B\cdot\sin C}$.
+\parthead{五、（15分）}
+设$x^{3}+mx^{2}-3x+n=0$，已知三根之平方和为$6$，且有两个根为相等的正数，求$m$，$n$的值.
+\parthead{六、（15分）}
+有一正圆台，上底面半径为$15\mathrm{cm}$，下底面半径为$10\mathrm{cm}$，母线长为$30\mathrm{cm}$，现将圆台按母线展开成扇形，求$\overline{AB}$之长.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\draw (-1.5,1.5) arc (180:360:1.5 and 0.35);
+\draw[dashed] (-1.5,1.5) arc (180:0:1.5 and 0.35);
+\draw (-1.5,1.5) -- (-1.0,-1.2);
+\draw (1.5,1.5) -- (1.0,-1.2);
+\draw (-1.0,-1.2) arc (180:360:1.0 and 0.28);
+\draw[dashed] (-1.0,-1.2) arc (180:0:1.0 and 0.28);
+\draw[dashed] (0,1.5) -- (0,-1.2);
+\draw (-1.5,1.5) -- (1.5,1.5);
+\node[above,inner sep=1pt] at (0.35,1.95) {$15$};
+\node[below,inner sep=1pt] at (0.35,-1.62) {$10$};
+\node[right,inner sep=1pt] at (1.42,0.15) {$30$};
+\end{tikzpicture}
+\hspace{2em}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (A) at ({3.2*cos(105)},{3.2*sin(105)-1.6});
+\coordinate (B) at ({3.2*cos(75)},{3.2*sin(75)-1.6});
+\coordinate (C) at ({2.1*cos(75)},{2.1*sin(75)-1.6});
+\coordinate (D) at ({2.1*cos(105)},{2.1*sin(105)-1.6});
+\draw (A) arc (105:75:3.2);
+\draw (B) -- (C);
+\draw (C) arc (75:105:2.1);
+\draw (D) -- (A);
+\draw (A) -- (B);
+\node[left,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (B) {$B$};
+\node[right,inner sep=1pt] at (C) {$C$};
+\node[left,inner sep=1pt] at (D) {$D$};
+\end{tikzpicture}
+\end{center}
+\parthead{七、（15分）}
+有四点$A$、$B$、$C$、$D$位于平面$M$、$N$之外，已知此四点在$M$平面上的投影在一直线上，在$N$平面上的投影为一平行四边形.证明此四点也是构成一平行四边形.
+\parthead{八、（17分）}
+有一正方形$ABCD$，一圆$O$位于其中，分别相切于$AD$及$AB$；另一圆$O'$也位于其中，分别相切于$DC$、$BC$，并和$\odot O$相切，求：
+\subqn{（1）}两圆半径之和等于多少？
+\subqn{（2）}当两圆半径各等于多少时，两圆面积之和为最小？
+\subqn{（3）}当两圆半径各等于多少时，两圆面积之和为最大？
+\begin{center}
+\begin{tikzpicture}[scale=1.5, line width=0.6pt]
+\coordinate (A) at (0,0); \coordinate (B) at (2.6,0);
+\coordinate (Cc) at (2.6,2.6); \coordinate (D) at (0,2.6);
+\draw (A) -- (B) -- (Cc) -- (D) -- cycle;
+\draw (0.95,0.95) circle (0.95);
+\draw (2.027,2.027) circle (0.573);
+\draw[dash dot] (A) -- (Cc);
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (Cc) {$C$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[below right,inner sep=1pt] at (0.98,0.92) {$O$};
+\node[below right,inner sep=1pt] at (2.06,1.99) {$O'$};
+\end{tikzpicture}
+\end{center}
+\parthead{附加题（1）（10分）}
+把八题中的正方形改为矩形，你该得出什么结果？
+\parthead{附加题（2）}
+把八题中的正方形改为棱长为$1$的正方体，圆改为球，其结果如何？
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{一、}
+$\dfrac{3+2\sqrt{3}}{2}$.
+\parthead{二、}
+$\dfrac{10a\cos\alpha\cos\beta}{\sin(\alpha-\beta)}$米.
+\begin{center}
+\begin{tikzpicture}[scale=1.25, line width=0.6pt]
+\coordinate (O) at (0,0); \coordinate (P) at (0,2.2);
+\coordinate (A) at (1.9,0); \coordinate (B) at (-1.35,0);
+\draw (-2.3,0) -- (2.3,0);
+\draw (0,-0.55) -- (0,2.95);
+\draw (A) -- ({0+0.32*(0-1.9)},{2.2+0.32*(2.2-0)});
+\draw (B) -- ({0+0.32*(0+1.35)},{2.2+0.32*(2.2-0)});
+\draw (P) ++(130.8:0.34) arc (130.8:90:0.34);
+\draw (P) ++(90:0.52) arc (90:58.5:0.52);
+\node[inner sep=1pt] at ({0.62*cos(103)},{2.2+0.62*sin(103)}) {$\alpha$};
+\node[inner sep=1pt] at ({0.72*cos(74)},{2.2+0.72*sin(74)}) {$\beta$};
+\node[above,inner sep=1pt] at (0,3.05) {北};
+\node[below,inner sep=1pt] at (0,-0.58) {南};
+\node[right,inner sep=1pt] at (2.32,0) {东};
+\node[left,inner sep=1pt] at (-2.32,0) {西};
+\node[inner sep=1pt] at (0.3,2.05) {$P$};
+\node[below,inner sep=1pt] at (0.12,-0.05) {$O$};
+\node[below,inner sep=1pt] at (A) {甲};
+\node[below,inner sep=1pt] at (B) {乙};
+\end{tikzpicture}
+\end{center}
+\parthead{三、}
+$x_{1}=\dfrac{\sqrt{2}+\sqrt{2}i}{2}$，$x_{2}=\dfrac{-\sqrt{2}+\sqrt{2}i}{2}$，$x_{3}=\dfrac{-\sqrt{2}-\sqrt{2}i}{2}$，$x_{4}=\dfrac{\sqrt{2}-\sqrt{2}i}{2}$.
+
+$\because$ 四根的模均为$1$，辐角依次为$\dfrac{\pi}{4}$、$\dfrac{3\pi}{4}$、$\dfrac{5\pi}{4}$、$\dfrac{7\pi}{4}$，相邻相差$\dfrac{\pi}{2}$（四次方根公式），$\therefore$ 它们是单位圆上内接正方形的四个顶点.
+\begin{center}
+\begin{tikzpicture}[scale=1.25, line width=0.6pt]
+\draw (-1.7,0) -- (1.7,0);
+\draw (0,-1.7) -- (0,1.7);
+\draw (0,0) circle (1.3);
+\draw ({1.3*cos(45)},{1.3*sin(45)}) -- ({1.3*cos(135)},{1.3*sin(135)}) -- ({1.3*cos(225)},{1.3*sin(225)}) -- ({1.3*cos(315)},{1.3*sin(315)}) -- cycle;
+\node[right,inner sep=1pt] at (1.72,0) {$x$};
+\node[above,inner sep=1pt] at (0,1.72) {$y$};
+\node[below right,inner sep=1pt] at (0.03,-0.03) {$O$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、}
+$\because A+B+C=180^{\circ}$，$\therefore \cos A=-\cos(B+C)$（互补角余弦）.
+
+$\because 2(\sin^{2}B+\sin^{2}C-\sin^{2}A)=(1-\cos2B)+(1-\cos2C)-(1-\cos2A)=2\cos^{2}A-2\cos(B+C)\cos(B-C)$（倍角、和差化积公式），$\therefore \sin^{2}B+\sin^{2}C-\sin^{2}A=\cos A\cdot2\sin B\sin C$，即$\cos A=\dfrac{\sin^{2}B+\sin^{2}C-\sin^{2}A}{2\sin B\cdot\sin C}$.
+\parthead{五、}
+$m=0$，$n=2$.
+\parthead{六、}
+$90\mathrm{cm}$.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\coordinate (O) at (0,0);
+\coordinate (A) at ({3.0*cos(105)},{3.0*sin(105)});
+\coordinate (B) at ({3.0*cos(75)},{3.0*sin(75)});
+\coordinate (C) at ({2.0*cos(75)},{2.0*sin(75)});
+\coordinate (D) at ({2.0*cos(105)},{2.0*sin(105)});
+\draw (O) -- (A); \draw (O) -- (B);
+\draw (A) arc (105:75:3.0);
+\draw (D) arc (105:75:2.0);
+\draw (A) -- (B);
+\node[below,inner sep=1pt] at (O) {$O$};
+\node[left,inner sep=1pt] at (A) {$A$};
+\node[right,inner sep=1pt] at (B) {$B$};
+\node[right,inner sep=1pt] at (C) {$C$};
+\node[left,inner sep=1pt] at (D) {$D$};
+\end{tikzpicture}
+\end{center}
+\parthead{七、}
+设$A_{1}$、$B_{1}$、$C_{1}$、$D_{1}$是$A$、$B$、$C$、$D$在平面$M$上的投影，$A_{2}$、$B_{2}$、$C_{2}$、$D_{2}$是在平面$N$上的投影.
+
+$\because AA_{1}$、$BB_{1}$、$CC_{1}$、$DD_{1}$都垂直于平面$M$，且$A_{1}$、$B_{1}$、$C_{1}$、$D_{1}$在平面$M$的一条直线$l$上，$\therefore A$、$B$、$C$、$D$都在通过$l$且与平面$M$垂直的平面$\pi$上，即四点共面.
+
+$\because AA_{2}\parallel BB_{2}\parallel CC_{2}\parallel DD_{2}$（同垂直于平面$N$），且$A_{2}B_{2}C_{2}D_{2}$是平行四边形，$\therefore$ 平面$AA_{2}B_{2}B$平行于平面$DD_{2}C_{2}C$（两组相交直线分别平行），此两平行平面被平面$\pi$所截，$\therefore AB\parallel CD$（平行平面截线）.同理$AD\parallel BC$，故$ABCD$是平行四边形.
+\begin{center}
+\begin{tikzpicture}[scale=1.2, line width=0.6pt]
+\coordinate (L) at (-3.7,0.4); \coordinate (T) at (-2.5,1.9);
+\coordinate (J) at (-1.2,-0.5); \coordinate (S) at (-2.4,-2.0);
+\draw (L) -- (T) -- (J) -- (S) -- cycle;
+\draw (S) -- (2.3,-2.0) -- (3.5,-0.5) -- (J);
+\coordinate (A) at (-0.7,1.0); \coordinate (B) at (1.1,0.4);
+\coordinate (C) at (2.3,1.6); \coordinate (D) at (0.5,2.2);
+\coordinate (A1) at (-2.4,0.28); \coordinate (B1) at (-1.8,-0.85);
+\coordinate (C1) at (-2.05,-0.38); \coordinate (D1) at (-2.65,0.75);
+\coordinate (A2) at (-0.7,-1.65); \coordinate (B2) at (1.1,-1.65);
+\coordinate (C2) at (2.3,-1.05); \coordinate (D2) at (0.5,-1.05);
+\draw (D1) -- (B1);
+\draw (A2) -- (B2) -- (C2) -- (D2) -- cycle;
+\draw[dashed] (A) -- (A1); \draw[dashed] (B) -- (B1);
+\draw[dashed] (C) -- (C1); \draw[dashed] (D) -- (D1);
+\draw[dashed] (A) -- (A2); \draw[dashed] (B) -- (B2);
+\draw[dashed] (C) -- (C2); \draw[dashed] (D) -- (D2);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\node[inner sep=1pt] at (-3.3,0.35) {$M$};
+\node[inner sep=1pt] at (-1.7,-1.7) {$N$};
+\node[above left,inner sep=2pt] at (A) {$A$};
+\node[inner sep=1pt] at (0.88,0.72) {$B$};
+\node[right,inner sep=2pt] at (C) {$C$};
+\node[above,inner sep=2pt] at (D) {$D$};
+\node[left,inner sep=2pt] at (A1) {$A_1$};
+\node[left,inner sep=2pt] at (B1) {$B_1$};
+\node[left,inner sep=2pt] at (C1) {$C_1$};
+\node[left,inner sep=2pt] at (D1) {$D_1$};
+\node[left,inner sep=2pt] at (A2) {$A_2$};
+\node[above left,inner sep=2pt] at (B2) {$B_2$};
+\node[right,inner sep=2pt] at (C2) {$C_2$};
+\node[above left,inner sep=2pt] at (D2) {$D_2$};
+\end{tikzpicture}
+\end{center}
+\parthead{八、}
+设正方形边长为$a$，$\odot O$半径为$R$，$\odot O'$半径为$r$.
+\subqn{（1）}$R+r=(2-\sqrt{2})a$.
+\subqn{（2）}$R=r=\dfrac{2-\sqrt{2}}{2}a$时面积和最小.
+\subqn{（3）}$R=\dfrac{1}{2}a$、$r=\left(\dfrac{3}{2}-\sqrt{2}\right)a$，或$r=\dfrac{1}{2}a$、$R=\left(\dfrac{3}{2}-\sqrt{2}\right)a$时面积和最大.
+\begin{center}
+\begin{tikzpicture}[scale=1.5, line width=0.6pt]
+\coordinate (A) at (0,0); \coordinate (B) at (2.6,0);
+\coordinate (Cc) at (2.6,2.6); \coordinate (D) at (0,2.6);
+\draw (A) -- (B) -- (Cc) -- (D) -- cycle;
+\draw (0.95,0.95) circle (0.95);
+\draw (2.027,2.027) circle (0.573);
+\draw[dash dot] (A) -- (Cc);
+\node[below left,inner sep=1pt] at (A) {$A$};
+\node[below right,inner sep=1pt] at (B) {$B$};
+\node[above right,inner sep=1pt] at (Cc) {$C$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[below right,inner sep=1pt] at (0.98,0.92) {$O$};
+\node[below right,inner sep=1pt] at (2.06,1.99) {$O'$};
+\end{tikzpicture}
+\end{center}
+\parthead{附加题（1）}
+设矩形$AB=b$、$BC=a$（$a<b$，且$b\leqslant2a$），则$R+r=(a+b)-\sqrt{2ab}$；$R=r=\dfrac{a+b-\sqrt{2ab}}{2}$时面积和最小；$R=\dfrac{1}{2}a$、$r=\dfrac{a}{2}+b-\sqrt{2ab}$，或$r=\dfrac{1}{2}a$、$R=\dfrac{a}{2}+b-\sqrt{2ab}$时面积和最大.
+\parthead{附加题（2）}
+两球半径之和为$\dfrac{3-\sqrt{3}}{2}$；$R=r=\dfrac{3-\sqrt{3}}{4}$时体积和最小；$R=\dfrac{1}{2}$、$r=1-\dfrac{\sqrt{3}}{2}$，或$r=\dfrac{1}{2}$、$R=1-\dfrac{\sqrt{3}}{2}$时体积和最大.
+\end{document}

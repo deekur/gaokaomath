@@ -1,0 +1,320 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes,patterns}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerif{Source Han Serif SC}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{#1}\hspace{0.5em}}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1965}年招生数学试题\par}
+\vspace{6pt}
+\parthead{1.（6分）}
+右面的二视图所表示的立体是什么？求出它的体积.
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt, scale=0.85]
+\coordinate (apex) at (0,2.3);
+\coordinate (BL) at (-1.6,0);
+\coordinate (BR) at (1.6,0);
+\draw (apex) -- (BL) -- (BR) -- cycle;
+\draw (apex) -- (-0.53,0);
+\draw (apex) -- (0.53,0);
+\draw[<->] (-0.31,2.52) -- (-1.91,0.22);
+\node[rotate=55.2] at (-1.42,1.59) {$2a$};
+\draw (-2.1,-0.5) -- (2.1,-0.5);
+\coordinate (Hc) at (0,-2.0);
+\coordinate (V0) at (1.05,-2.0);
+\coordinate (V1) at (0.525,-1.091);
+\coordinate (V2) at (-0.525,-1.091);
+\coordinate (V3) at (-1.05,-2.0);
+\coordinate (V4) at (-0.525,-2.909);
+\coordinate (V5) at (0.525,-2.909);
+\draw (V0) -- (V1) -- (V2) -- (V3) -- (V4) -- (V5) -- cycle;
+\draw (Hc) -- (V0);
+\draw (Hc) -- (V1);
+\draw (Hc) -- (V2);
+\draw (Hc) -- (V3);
+\draw (Hc) -- (V4);
+\draw (Hc) -- (V5);
+\draw[<->] (-0.525,-3.25) -- (0.525,-3.25);
+\node[fill=white, inner sep=1pt] at (0,-3.25) {$a$};
+\end{tikzpicture}
+\end{center}
+\parthead{2.（14分）}
+在$A$处的甲船测得乙船在北偏西$49^\circ48'$的$B$处以$22$浬/小时的速度向正北方向行驶. 甲船立即从$A$处出发，以速度$26$浬/小时向北偏西$\alpha$度的方向沿直线驶去，追赶乙船. 问$\alpha$是多大角度时，经过一段时间，甲船能够在某处$C$恰好与乙船相遇？（$\lg2.2=0.3424$，$\lg2.6=0.4150$；$\lg$是以$10$为底的对数符号.）
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt, scale=1.3]
+\coordinate (A) at (0,0);
+\coordinate (B) at (-1.146,0.968);
+\coordinate (C) at (-0.447,2.663);
+\draw (0,-0.7) -- (0,3.1);
+\draw (-1.7,0) -- (1.1,0);
+\node at (0,3.32) {北};
+\node at (0,-0.92) {南};
+\node at (-1.92,0) {西};
+\node at (1.32,0) {东};
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) + (90:0.62) arc (90:99.53:0.62);
+\draw (A) + (90:0.9) arc (90:139.8:0.9);
+\node[font=\scriptsize] at (-0.065,0.78) {$\alpha$};
+\node[font=\footnotesize, rotate=30] at (-0.55,1.05) {$49^\circ48'$};
+\node[left] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[above right] at (A) {$A$};
+\end{tikzpicture}
+\end{center}
+\begin{center}
+{\linespread{1}\fontsize{12}{15}\selectfont\SHSerifSB\CJKfamily{shsemibold}正弦对数表\par}
+\vspace{3pt}
+{\scriptsize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.9}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+$A$ & $0'$ & $6'$ & $12'$ & $18'$ & $24'$ & $30'$ & $36'$ & $42'$ & $48'$ & $54'$ & $60'$ & & $1'$ & $2'$ & $3'$ \\
+\hline\hline
+$40^\circ$ & $\overline{1}.8081$ & $8090$ & $8099$ & $8108$ & $8117$ & $8125$ & $8134$ & $8143$ & $8152$ & $8161$ & $8169$ & $49^\circ$ & $1$ & $3$ & $4$ \\
+$41^\circ$ & $8169$ & $8178$ & $8187$ & $8195$ & $8204$ & $8213$ & $8221$ & $8230$ & $8238$ & $8247$ & $8255$ & $48^\circ$ & $1$ & $3$ & $4$ \\
+$42^\circ$ & $8255$ & $8264$ & $8272$ & $8280$ & $8289$ & $8297$ & $8305$ & $8313$ & $8322$ & $8330$ & $8338$ & $47^\circ$ & $1$ & $3$ & $4$ \\
+$43^\circ$ & $8338$ & $8346$ & $8354$ & $8362$ & $8370$ & $8378$ & $8386$ & $8394$ & $8402$ & $8410$ & $8418$ & $46^\circ$ & $1$ & $3$ & $4$ \\
+$44^\circ$ & $8418$ & $8426$ & $8433$ & $8441$ & $8449$ & $8457$ & $8464$ & $8472$ & $8480$ & $8487$ & $\overline{1}.8495$ & $45^\circ$ & $1$ & $3$ & $4$ \\
+\noalign{\vspace{3pt}}
+$45^\circ$ & $\overline{1}.8495$ & $8502$ & $8510$ & $8517$ & $8525$ & $8532$ & $8540$ & $8547$ & $8555$ & $8562$ & $8569$ & $44^\circ$ & $1$ & $2$ & $4$ \\
+$46^\circ$ & $8569$ & $8577$ & $8584$ & $8591$ & $8598$ & $8606$ & $8613$ & $8620$ & $8627$ & $8634$ & $8641$ & $43^\circ$ & $1$ & $2$ & $3$ \\
+$47^\circ$ & $8641$ & $8648$ & $8655$ & $8662$ & $8669$ & $8676$ & $8683$ & $8690$ & $8697$ & $8704$ & $8711$ & $42^\circ$ & $1$ & $2$ & $3$ \\
+$48^\circ$ & $8711$ & $8718$ & $8724$ & $8731$ & $8738$ & $8745$ & $8751$ & $8758$ & $8765$ & $8771$ & $8778$ & $41^\circ$ & $1$ & $2$ & $3$ \\
+$49^\circ$ & $8778$ & $8784$ & $8791$ & $8797$ & $8804$ & $8810$ & $8817$ & $8823$ & $8830$ & $8836$ & $\overline{1}.8843$ & $40^\circ$ & $1$ & $2$ & $3$ \\
+\hline
+\end{tabular}}
+\vspace{3pt}
+
+{\linespread{1}\fontsize{12}{15}\selectfont\SHSerifSB\CJKfamily{shsemibold}余弦对数表\par}
+\end{center}
+\parthead{3.（15分）}
+把地球看作半径为$R$的球. 设$A$、$B$两地的纬度相同，都是$\alpha$度，它们的经度相差$\beta$度（$0^\circ<\beta\leqslant180^\circ$）. 求$A$、$B$两地之间的球面距离（即大圆弧长）.
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt, scale=1.8]
+\coordinate (O) at (0,0);
+\coordinate (C0) at (0,0.594);
+\draw (O) circle (1.3);
+\draw[dashed] (0,1.29) -- (0,-1.29);
+\begin{scope}
+\draw (1.3,0) arc (0:-180:1.3 and 0.3);
+\draw[dashed] (1.3,0) arc (0:180:1.3 and 0.3);
+\draw (0,1.3) arc (90:-90:0.41 and 1.3);
+\draw (0,1.3) arc (90:-90:1.18 and 1.3);
+\end{scope}
+\draw[dashed] (1.131,0.641) arc (10.5:169.5:1.15 and 0.26);
+\draw (-1.131,0.641) arc (169.5:370.5:1.15 and 0.26);
+\coordinate (Apt) at (0.395,0.350);
+\coordinate (Bpt) at (1.086,0.508);
+\draw (O) -- (Apt);
+\draw[dashed] (O) -- (Bpt);
+\draw[dashed] (O) -- (1.08,-0.167);
+\draw[dashed] (C0) -- (Bpt);
+\draw[dashed] (C0) -- (Apt);
+\draw (O) + (-9:0.34) arc (-9:41.5:0.34);
+\node at (0.55,0.10) {\scriptsize $\alpha$};
+\draw (C0) + (-31.7:0.2) arc (-31.7:-4.5:0.2);
+\node at (0.13,0.405) {\scriptsize $\beta$};
+\node[left] at (-0.10,0) {$O$};
+\node at (0.52,0.55) {$A$};
+\node at (1.28,0.50) {$B$};
+\end{tikzpicture}
+\end{center}
+\needspace{5\baselineskip}\parthead{4.（15分）}
+\subqn{(1)}证明$|\sin2x|\leqslant2|\sin x|$.（$x$为任意值）
+\subqn{(2)}已知$n$为任意正整数，用数学归纳法证明
+\[
+|\sin nx|\leqslant n|\sin x|.\quad\text{（$x$为任意值）}
+\]
+\parthead{5.（15分）}
+已知一点$P$的坐标是$(4,-2)$，直线$l$的方程是$y-x+5=0$，曲线$C$的方程是$\dfrac{(x+1)^2}{2}+\dfrac{(y-1)^2}{4}=1$.求经过$P$点而与$l$垂直的直线和曲线$C$的交点的坐标，并画出此题的略图.
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt]
+\begin{scope}[line width=0.4pt]
+\foreach \x in {-1.92,-1.6,-1.28,-0.96,-0.64,-0.32,0,0.32,0.64,0.96,1.28,1.6,1.92} \draw (\x,-2.02) -- (\x,2.02);
+\foreach \y in {-1.92,-1.6,-1.28,-0.96,-0.64,-0.32,0,0.32,0.64,0.96,1.28,1.6,1.92} \draw (-2.02,\y) -- (2.02,\y);
+\end{scope}
+\draw[->] (0,-2.35) -- (0,2.28);
+\draw[->] (-2.35,0) -- (2.28,0);
+\node at (0.16,2.3) {$Y$};
+\node at (2.42,0) {$X$};
+\node at (0.17,-0.17) {$O$};
+\end{tikzpicture}
+\end{center}
+\parthead{6.（17分）}
+当$p$是什么实数时，方程$x^2+px-3=0$与方程$x^2-4x-(p-1)=0$有一个公共根？并求出这个公共根.
+\clearpage
+\parthead{7.（18分）}
+已知抛物线$y^2=2x$.
+\subqn{(1)}在抛物线上任意取两点$P_1(x_1,y_1)$，$P_2(x_2,y_2)$，经过线段$P_1P_2$的中点作直线平行于抛物线的轴，和抛物线交于点$P_3$.证明$\triangle P_1P_2P_3$的面积为$\dfrac{1}{16}|y_1-y_2|^3$.
+\subqn{(2)}经过线段$P_1P_3$和$P_2P_3$的中点，分别作直线平行于抛物线的轴，和抛物线依次交于$Q_1$、$Q_2$，试将$\triangle P_1P_3Q_1$与$\triangle P_2P_3Q_2$的面积和用$y_1$、$y_2$表示出来.
+\subqn{(3)}仿照（2）又可以作出四个更小的三角形，照这样继续下去，可以作出一系列的三角形，由此设法求出线段$P_1P_2$与抛物线所围成的图形的面积.
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt]
+\draw[->] (0,-1.85) -- (0,2.3);
+\draw[->] (-0.15,0) -- (3.4,0);
+\node at (0.16,2.3) {$Y$};
+\node at (3.54,0) {$x$};
+\node[below left] at (0,0) {$O$};
+\coordinate (P1) at (2.535,1.95);
+\coordinate (P2) at (1.215,-1.35);
+\coordinate (P3) at (0.06,0.30);
+\coordinate (Q1) at (0.844,1.125);
+\coordinate (Q2) at (0.184,-0.525);
+\draw[domain=-2.3:2.7, samples=100] plot ({\x*\x*0.375}, {0.75*\x});
+\draw (P3) -- (P1) -- (P2) -- cycle;
+\draw (Q1) -- (P1);
+\draw (Q1) -- (P3);
+\draw (Q2) -- (P2);
+\draw (Q2) -- (P3);
+\draw[dashed] (P3) -- (1.875,0.30);
+\draw[dashed] (Q1) -- (1.298,1.125);
+\draw[dashed] (Q2) -- (0.638,-0.525);
+\node[left] at (-0.12,0.30) {$P_3$};
+\node[right] at (P1) {$P_1(x_1,y_1)$};
+\node[right] at (P2) {$P_2(x_2,y_2)$};
+\node at (0.55,1.50) {$Q_1$};
+\node[left] at (-0.12,-0.525) {$Q_2$};
+\end{tikzpicture}
+\end{center}
+\parthead{8.附加题（15分）}
+\subqn{(1)}已知$a$，$b$，$c$为实数，证明$a$，$b$，$c$都为正数的充要条件是：\newline $a+b+c>0$，$ab+bc+ca>0$，$abc>0$.
+\subqn{(2)}已知方程
+\[
+x^3+px^2+qx+r=0
+\]
+的三个根$\alpha$，$\beta$，$\gamma$都是实数，证明$\alpha$，$\beta$，$\gamma$是一个三角形的三个边长的充要条件是：
+\[
+\begin{cases}
+p<0\text{，}\ q>0\text{，}\ r<0\text{，}\\
+p^3>4pq-8r.
+\end{cases}
+\]
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}
+\vspace{6pt}
+\parthead{1.}
+正六棱锥，体积为$\dfrac32a^3$.
+\parthead{2.}
+$\alpha=9^\circ33'$.
+\parthead{3.}
+$\dfrac{2\pi R}{180}\arcsin\left(\cos\alpha\sin\dfrac{\beta}{2}\right)$.
+\parthead{4.}
+\subqn{(1)}证明：$\sin2x=2\sin x\cos x$，$|\cos x|\leqslant1$，所以$|\sin2x|=2|\sin x\cos x|=2|\sin x||\cos x|\leqslant2|\sin x|$.
+\subqn{(2)}证明：{\SHSerif ①}当$n=1,2$时，$|\sin x|=|\sin x|$，$|\sin2x|\leqslant2|\sin x|$，故$n=1,2$时该不等式成立；{\SHSerif ②}假定$n=k$时该不等式成立，即有$|\sin kx|\leqslant k|\sin x|$，则$n=k+1$时有$|\sin(k+1)x|=|\sin kx\cos x+\sin x\cos kx|\leqslant|\sin kx\cos x|+|\sin x\cos kx|\leqslant k|\sin x|+|\sin x|\leqslant(k+1)|\sin x|$，故$n=k+1$时该不等式也成立.总结{\SHSerif ①}及{\SHSerif ②}即知，对任意的正整数$n$该不等式都成立.
+\parthead{5.}
+交点坐标为$A(-1,3)$，$B\left(\dfrac13,\dfrac53\right)$.略图如下：
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt]
+\draw[step=0.5cm, line width=0.4pt] (-2.5,-3.5) grid (3.5,2.5);
+\draw[->] (0,-3.5) -- (0,2.75);
+\draw[->] (-2.5,0) -- (3.75,0);
+\draw (-0.5,0.5) ellipse (0.707 and 1.0);
+\draw (-1.5,2.5) -- (3.5,-2.5);
+\draw (-1.0,-3.5) -- (3.5,1.0);
+\fill (-0.5,1.5) circle (1.2pt);
+\fill (0.167,0.833) circle (1.2pt);
+\fill (2.0,-1.0) circle (1.2pt);
+\node at (-0.5,1.72) {$A$};
+\node at (0.32,0.95) {$B$};
+\node[right] at (2.0,-1.0) {$P(4,-2)$};
+\node at (3.05,-1.55) {$l_1$};
+\node at (0.3,-2.55) {$l$};
+\node at (3.89,0) {$X$};
+\node at (0.16,2.8) {$Y$};
+\node at (-0.2,-0.18) {$O$};
+\end{tikzpicture}
+\end{center}
+\parthead{6.}
+$p=-2$，公根$x=3$.
+\clearpage
+\parthead{7.}
+\subqn{(1)}证明：线段$P_1P_2$中点$M$的坐标为$\left(\dfrac{x_1+x_2}{2},\dfrac{y_1+y_2}{2}\right)$.又因$x_1=\dfrac{y_1^2}{2}$，$x_2=\dfrac{y_2^2}{2}$，所以$M$的坐标为$\left(\dfrac{y_1^2+y_2^2}{4},\dfrac{y_1+y_2}{2}\right)$.$P_3$点的坐标可由方程组$\begin{cases}y^2=2x,\\y=\dfrac{y_1+y_2}{2}\end{cases}$解得：$x_3=\dfrac{(y_1+y_2)^2}{8}$，$y_3=\dfrac{y_1+y_2}{2}$.又因$S_{\triangle P_1P_2P_3}=\dfrac12\left|\begin{matrix}x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1\end{matrix}\right|$的绝对值，而$\left|\begin{matrix}x_1&y_1&1\\x_2&y_2&1\\x_3&y_3&1\end{matrix}\right|=\left|\begin{matrix}\dfrac{y_1^2}{2}&y_1&1\\\dfrac{y_2^2}{2}&y_2&1\\\dfrac{(y_1+y_2)^2}{8}&\dfrac{y_1+y_2}{2}&1\end{matrix}\right|=\dfrac18\left|\begin{matrix}4y_1^2&y_1&1\\4y_2^2&y_2&1\\(y_1+y_2)^2&\dfrac{y_1+y_2}{2}&1\end{matrix}\right|=-\dfrac18(y_1-y_2)^3$.所以$S_{\triangle P_1P_2P_3}=\dfrac12\left|-\dfrac18(y_1-y_2)^3\right|=\dfrac{1}{16}|y_1-y_2|^3$.
+\subqn{(2)}利用（1）的结论易知$S_{\triangle P_1P_3Q_1}=\dfrac{1}{16}\left|y_1-\dfrac{y_1+y_2}{2}\right|^3=\dfrac{1}{2^7}|y_1-y_2|^3$，$S_{\triangle P_2P_3Q_2}=\dfrac{1}{16}\left|\dfrac{y_1+y_2}{2}-y_2\right|^3=\dfrac{1}{2^7}|y_1-y_2|^3$，所以$S_{\triangle P_1P_3Q_1}+S_{\triangle P_2P_3Q_2}=\dfrac{1}{2^6}|y_1-y_2|^3$.
+\subqn{(3)}每次所得到的三角形面积组成一个无穷递缩等比数列，首项是$\dfrac{1}{16}|y_1-y_2|^3$，公比是$\dfrac14$.这个数列的和就是$P_1P_2$与抛物线所围成的图形的面积：$S=\lim_{n\to\infty}S_n=\dfrac{\frac{1}{16}|y_1-y_2|^3}{1-\frac14}=\dfrac{1}{12}|y_1-y_2|^3$.
+\begin{center}
+\begin{tikzpicture}[line width=0.7pt]
+\draw[->] (0,-1.85) -- (0,2.3);
+\draw[->] (-0.15,0) -- (3.4,0);
+\node at (0.16,2.3) {$Y$};
+\node at (3.54,0) {$x$};
+\node[below left] at (0,0) {$O$};
+\coordinate (P1) at (2.535,1.95);
+\coordinate (P2) at (1.215,-1.35);
+\coordinate (P3) at (0.06,0.30);
+\coordinate (Q1) at (0.844,1.125);
+\coordinate (Q2) at (0.184,-0.525);
+\draw[domain=-2.3:2.7, samples=100] plot ({\x*\x*0.375}, {0.75*\x});
+\draw (P3) -- (P1) -- (P2) -- cycle;
+\draw (Q1) -- (P1);
+\draw (Q1) -- (P3);
+\draw (Q2) -- (P2);
+\draw (Q2) -- (P3);
+\draw[dashed] (P3) -- (1.875,0.30);
+\draw[dashed] (Q1) -- (1.298,1.125);
+\draw[dashed] (Q2) -- (0.638,-0.525);
+\node[left] at (-0.12,0.30) {$P_3$};
+\node[right] at (P1) {$P_1(x_1,y_1)$};
+\node[right] at (P2) {$P_2(x_2,y_2)$};
+\node at (0.55,1.50) {$Q_1$};
+\node[left] at (-0.12,-0.525) {$Q_2$};
+\node[right] at (2.05,0.18) {$M$};
+\end{tikzpicture}
+\end{center}
+\parthead{8.}
+\subqn{(1)}证明：必要性是显然的：由$a>0$，$b>0$，$c>0$，根据不等式的性质很容易推出$a+b+c>0$，$ab+bc+ca>0$，$abc>0$. 充分性：由$abc>0$知$a$，$b$，$c$中负数的个数为$0$或$2$. 若有两个负数，不失一般性设$a<0$，$b<0$，$c>0$，由$ab+bc+ca>0$得$a(b+c)+bc>0$；$bc<0$，故$a(b+c)>0$；$a<0$，故$b+c<0$，与$a+b+c>0$矛盾. 故$a>0$，$b>0$，$c>0$.
+\subqn{(2)}证明：$\alpha$，$\beta$，$\gamma$是方程$x^3+px^2+qx+r=0$的根，故
+\[
+(x-\alpha)(x-\beta)(x-\gamma)=x^3+px^2+qx+r,
+\]
+于是
+\[
+\begin{cases}
+\alpha+\beta+\gamma=-p,\\
+\alpha\beta+\beta\gamma+\gamma\alpha=q,\\
+\alpha\beta\gamma=-r.
+\end{cases}
+\]
+先证必要性. $\alpha$，$\beta$，$\gamma$是三角形三条边的长，故$\alpha>0$，$\beta>0$，$\gamma>0$，且
+\[
+\begin{cases}
+\alpha+\beta-\gamma>0,\\
+\beta+\gamma-\alpha>0,\\
+\gamma+\alpha-\beta>0.
+\end{cases}
+\]
+由$\alpha+\beta+\gamma>0$得$-p>0$，即$p<0$；由$\alpha\beta+\beta\gamma+\gamma\alpha>0$得$q>0$；由$\alpha\beta\gamma>0$得$-r>0$，即$r<0$. 而
+\begin{align*}
+p^3-4pq+8r&=-(\alpha+\beta+\gamma)^3+4(\alpha+\beta+\gamma)(\alpha\beta+\beta\gamma+\gamma\alpha)-8\alpha\beta\gamma\\
+&=(\alpha+\beta+\gamma)(-\alpha^2-\beta^2-\gamma^2+2\alpha\beta+2\beta\gamma+2\gamma\alpha)-8\alpha\beta\gamma\\
+&=\alpha^2\beta+\alpha^2\gamma+\alpha\beta^2+\alpha\gamma^2+\beta^2\gamma+\beta\gamma^2-\alpha^3-\beta^3-\gamma^3-2\alpha\beta\gamma\\
+&=(\alpha+\beta-\gamma)(\beta+\gamma-\alpha)(\gamma+\alpha-\beta)>0,
+\end{align*}
+故$p^3>4pq-8r$. 再证充分性. 由$p<0$，$q>0$，$r<0$得$\alpha+\beta+\gamma>0$，$\alpha\beta+\beta\gamma+\gamma\alpha>0$，$\alpha\beta\gamma>0$，由（1）得$\alpha>0$，$\beta>0$，$\gamma>0$. 由$p^3>4pq-8r$得$p^3-4pq+8r>0$，即$(\alpha+\beta-\gamma)(\beta+\gamma-\alpha)(\gamma+\alpha-\beta)>0$. 这三个括号之积为正数，故不能同时为负；若有两个为负，例如$\alpha+\beta-\gamma<0$，$\alpha+\gamma-\beta<0$，相加得$\alpha<0$，与上面矛盾. 故$\alpha+\beta-\gamma>0$，$\beta+\gamma-\alpha>0$，$\gamma+\alpha-\beta>0$，即$\alpha+\beta>\gamma$，$\beta+\gamma>\alpha$，$\gamma+\alpha>\beta$. 三个数中任意两个数之和都大于第三个数，以这三个数为边长的三角形必然存在，因而$\alpha$，$\beta$，$\gamma$是三角形的三条边长.
+\end{document}

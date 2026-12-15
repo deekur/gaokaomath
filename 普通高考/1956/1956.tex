@@ -1,0 +1,184 @@
+\documentclass[UTF8,12pt]{ctexart}
+\usepackage[a4paper,top=1.27cm,bottom=1.27cm,left=1.27cm,right=1.27cm]{geometry}
+\usepackage{amsmath}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{angles,quotes}
+\usepackage{unicode-math}
+\linespread{1.35}
+\setlength{\lineskip}{4pt}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  SizeFeatures={
+    {Size={-8.5}, Font=lmroman8-regular.otf},
+    {Size={8.5-10.95}, Font=lmroman10-regular.otf},
+    {Size={10.95-14.4}, Font=lmroman12-regular.otf},
+    {Size={14.4-}, Font=lmroman17-regular.otf},
+  },
+]
+\setCJKmainfont{Source Han Serif SC}
+\setCJKfamilyfont{shsemibold}{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifSB{Source Han Serif SC SemiBold}
+\newfontfamily\SHSerifB{Source Han Serif SC Bold}
+\newfontface\QnBold{lmroman12-bold.otf}
+\setmathfont{Latin Modern Math}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\newcommand{\qn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\QnBold #1}.}\hspace{0.5em}}
+\newcommand{\cqn}[1]{\par\hangindent=2.6em\hangafter=1\noindent\makebox[2.1em][r]{{\SHSerifSB\CJKfamily{shsemibold} #1、}}\hspace{0.5em}}
+\newcommand{\subqn}[1]{\par\hangindent=4.1em\hangafter=1\noindent\makebox[3.6em][r]{#1}\hspace{0.5em}}
+\newlength{\subqninner}
+\AtBeginDocument{\settowidth{\subqninner}{iii}}
+\newcommand{\eqlabel}[1]{（\makebox[\subqninner][c]{#1}）}
+\newcommand{\parthead}[1]{\par\vspace{10pt}{\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}#1\par}\vspace{6pt}\par}
+\begin{document}
+\pagestyle{empty}
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}全国高等学校{\rmfamily 1956}年招生数学试题\par}
+\vspace{6pt}
+\parthead{一、（每小题8分，共40分）}
+\cqn{甲}利用对数性质，计算$\lg^{2}5+\lg 2\cdot\lg 50$.（注：$\lg$是以$10$为底的对数$\log_{10}$的记号.）
+\cqn{乙}设$m$是实数，求证方程$2x^{2}-(4m-1)x-m^{2}-m=0$的两个根必定都是实数根.
+\cqn{丙}设$M$是$\triangle ABC$的边$AC$的中点，过$M$作直线交$AB$于$E$，过$B$作直线平行于$ME$交$AC$直线于$F$. 求证$\triangle AEF$的面积等于$\triangle ABC$的面积的一半.
+\cqn{丁}一个三角形三边的长分别是$3$尺，$4$尺及$\sqrt{37}$尺，求这个三角形的最大角的度数.
+\cqn{戊}设$\tan\alpha$与$\tan\beta$是方程$x^{2}+6x+7=0$的两个根. 求证：$\sin(\alpha+\beta)=\cos(\alpha+\beta)$.
+\parthead{二、（12分）}
+解联立方程
+\[
+\left\{\begin{aligned}
+&7\sqrt{x+y}-x-y=12\\
+&x^{2}+y^{2}=136
+\end{aligned}\right.\qquad
+\begin{aligned}
+&(1)\\
+&(2)
+\end{aligned}
+\]
+\parthead{三、（15分）}
+设$P$是等边三角形$ABC$外接圆的$\overset{\frown}{BC}$上的一点，求证：$PA^{2}=AB^{2}+PB\cdot PC$.
+\parthead{四、（15分）}
+有一四棱柱体，底面$ABCD$为菱形，$\angle A'AB=\angle A'AD$（如图），求证平面$AA'CC'$垂直于底面$ABCD$.
+\begin{center}
+\begin{tikzpicture}[scale=1.3, line width=0.6pt]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.6,0);
+\coordinate (C) at (3.9,0.85);
+\coordinate (D) at (1.3,0.85);
+\coordinate (A1) at (0.55,1.75);
+\coordinate (B1) at (3.15,1.75);
+\coordinate (C1) at (4.45,2.6);
+\coordinate (D1) at (1.85,2.6);
+\draw (A) -- (B) -- (C) -- (C1) -- (D1) -- (A1) -- cycle;
+\draw (A1) -- (B1) -- (C1);
+\draw (B) -- (B1);
+\draw (A1) -- (C1);
+\draw[dashed] (A) -- (D) -- (C);
+\draw[dashed] (D) -- (D1);
+\draw[dashed] (A) -- (C);
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above left,inner sep=1pt] at (D) {$D$};
+\node[left] at (A1) {$A'$};
+\node[above] at (B1) {$B'$};
+\node[right] at (C1) {$C'$};
+\node[above] at (D1) {$D'$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、（18分）}
+若三角形的三个角成等差级数，则其中一定有一个角是$60^{\circ}$；若这样的三角形的三边又成等比级数，则三个角都是$60^{\circ}$，试证之.
+\clearpage
+{\centering\linespread{1}\fontsize{16}{20}\selectfont\SHSerifSB\CJKfamily{shsemibold}参考简答\par}\vspace{6pt}
+\parthead{一、}
+\cqn{甲}$1$.
+\cqn{乙}证明：$\because$方程的判别式为$(4m-1)^{2}+8(m^{2}+m)=24m^{2}+1>0$，$\therefore$方程的两个根都是实数根.
+\cqn{丙}证明：连接$BM$. $\because BF\parallel ME$（已知），$\therefore\triangle BEF$与$\triangle BMF$同底$BF$、等高，面积相等. $\because\triangle AEF$的面积等于$\triangle ABF$与$\triangle BEF$的面积之和，$\triangle ABM$的面积等于$\triangle ABF$与$\triangle BMF$的面积之和，$\therefore\triangle AEF$的面积等于$\triangle ABM$的面积. $\because M$是$AC$的中点（已知），$\therefore\triangle ABM$的面积等于$\triangle ABC$面积的一半，$\therefore\triangle AEF$的面积等于$\triangle ABC$面积的一半.
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line width=0.6pt]
+\coordinate (A) at (3.6,3.2);
+\coordinate (B) at (1.2,1.8);
+\coordinate (C) at (3.9,0);
+\coordinate (M) at (3.75,1.6);
+\coordinate (E) at (-0.12,1.03);
+\coordinate (F) at (3.697,2.168);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (B) -- (E);
+\draw (E) -- (M);
+\draw (B) -- (F);
+\draw (B) -- (M);
+\draw (E) -- (F);
+\node[above] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right] at (M) {$M$};
+\node[left] at (E) {$E$};
+\node[right] at (F) {$F$};
+\end{tikzpicture}
+\end{center}
+\cqn{丁}$120^{\circ}$.
+\cqn{戊}证明：$\because\tan\alpha$、$\tan\beta$是方程$x^{2}+6x+7=0$的两个根（已知），$\therefore\tan\alpha+\tan\beta=-6$，$\tan\alpha\cdot\tan\beta=7$（韦达定理）. $\because\tan(\alpha+\beta)=\dfrac{\tan\alpha+\tan\beta}{1-\tan\alpha\cdot\tan\beta}=\dfrac{-6}{1-7}=1$（正切的和角公式），$\therefore\dfrac{\sin(\alpha+\beta)}{\cos(\alpha+\beta)}=1$，$\therefore\sin(\alpha+\beta)=\cos(\alpha+\beta)$.
+\parthead{二、}
+$\left\{\begin{aligned}x&=\dfrac{9+\sqrt{191}}{2}\\ y&=\dfrac{9-\sqrt{191}}{2}\end{aligned}\right.$，
+$\left\{\begin{aligned}x&=\dfrac{9-\sqrt{191}}{2}\\ y&=\dfrac{9+\sqrt{191}}{2}\end{aligned}\right.$，
+$\left\{\begin{aligned}x&=10\\ y&=6\end{aligned}\right.$，
+$\left\{\begin{aligned}x&=6\\ y&=10\end{aligned}\right.$.
+\parthead{三、}
+证明：连接$AP$交$BC$于$M$. $\because\angle APB=\angle ACB=60^{\circ}$（同弧所对的圆周角相等），$\angle ABM=60^{\circ}$，$\therefore\triangle ABM\sim\triangle APB$（两角对应相等），$\therefore\dfrac{AB}{AP}=\dfrac{AM}{AB}$，$\therefore AB^{2}=PA\cdot MA$. $\because\angle MBP=\angle CAP$（同弧所对的圆周角相等），$\angle MPB=\angle CPA$（同弧所对的圆周角相等），$\therefore\triangle BPM\sim\triangle APC$（两角对应相等），$\therefore\dfrac{PM}{PC}=\dfrac{PB}{PA}$，$\therefore PA\cdot PM=PB\cdot PC$. $\because PA\cdot MA+PA\cdot PM=PA^{2}$，$\therefore PA^{2}=AB^{2}+PB\cdot PC$.
+\begin{center}
+\begin{tikzpicture}[scale=1.15, line width=0.6pt]
+\coordinate (A) at (2,3.464);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4,0);
+\coordinate (P) at (2.79,-1.015);
+\coordinate (M) at (2.611,0);
+\draw (2,1.155) circle[radius=2.309];
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (P);
+\draw (B) -- (P);
+\draw (C) -- (P);
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below right] at (P) {$P$};
+\node[above right,inner sep=1pt] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\parthead{四、}
+证明：连接菱形底面$ABCD$的对角线$AC$、$BD$，交于$O$. $\because ABCD$是菱形（已知），$\therefore AC\perp BD$（菱形的对角线互相垂直），且$O$是$BD$的中点. $\because\angle A'AB=\angle A'AD$（已知），$AB=AD$（菱形的邻边相等），$A'A$为公共边，$\therefore\triangle A'AB\cong\triangle A'AD$（边角边），$\therefore A'B=A'D$. $\because\triangle A'BD$是等腰三角形，$O$是底边$BD$的中点，$\therefore A'O\perp BD$（等腰三角形底边上的中线也是高）. $\because BD$垂直于平面$AA'CC'$内的两条相交直线$AC$与$A'O$，$\therefore BD\perp$平面$AA'CC'$（直线与平面垂直的判定定理）. $\because$底面$ABCD$过$BD$，$\therefore$平面$AA'CC'$垂直于底面$ABCD$（平面与平面垂直的判定定理）.
+\begin{center}
+\begin{tikzpicture}[scale=1.3, line width=0.6pt]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.8,0);
+\coordinate (C) at (4.0,1.3);
+\coordinate (D) at (1.2,1.3);
+\coordinate (A1) at (0.9,2.3);
+\coordinate (B1) at (3.7,2.3);
+\coordinate (C1) at (4.9,3.6);
+\coordinate (D1) at (2.1,3.6);
+\coordinate (O) at (2.0,0.65);
+\draw (A) -- (B) -- (C) -- (C1) -- (D1) -- (A1) -- cycle;
+\draw (A1) -- (B1) -- (C1);
+\draw (B) -- (B1);
+\draw[dashed] (A) -- (D) -- (C);
+\draw[dashed] (D) -- (D1);
+\draw[dashed] (A) -- (C);
+\draw[dashed] (B) -- (D);
+\draw (A1) -- (B);
+\draw (A1) -- (D);
+\draw[dashed] (A1) -- (O);
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[inner sep=1pt] at (0.72,1.12) {$D$};
+\node[left] at (A1) {$A'$};
+\node[above] at (B1) {$B'$};
+\node[right] at (C1) {$C'$};
+\node[above] at (D1) {$D'$};
+\node[inner sep=1pt] at (2.64,0.48) {$O$};
+\end{tikzpicture}
+\end{center}
+\parthead{五、}
+证明：设三角形的三个角依次为$A$、$B$、$C$. $\because$三个角成等差级数（已知），$\therefore B-A=C-B$，$\therefore A+C=2B$. $\because A+B+C=180^{\circ}$（三角形内角和定理），$\therefore 3B=180^{\circ}$，$\therefore B=60^{\circ}$. $\because$三边成等比级数（已知），$\therefore$可设三边依次为$a$、$aq$、$aq^{2}$（$a>0$，$q>0$），且边$aq$所对的角为$60^{\circ}$. $\because (aq)^{2}=a^{2}+a^{2}q^{4}-2a\cdot aq^{2}\cos 60^{\circ}$（余弦定理），$\therefore q^{4}-2q^{2}+1=0$，$\therefore (q^{2}-1)^{2}=0$，$\therefore q=1$，$\therefore$三边相等，$\therefore$三个角都是$60^{\circ}$.
+\end{document}
