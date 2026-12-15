@@ -283,4 +283,4 @@
 [**DxAThing/Gaokao-Math-Problems-Compilation**](https://github.com/DxAThing/Gaokao-Math-Problems-Compilation)
 </details>
 
-**Last updated: December 14, 2026. The latest Chinese version prevails; other versions are for reference only.**
+**Last updated: December 15, 2026. The latest Chinese version prevails; other versions are for reference only.**
